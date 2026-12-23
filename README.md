@@ -515,17 +515,17 @@ Every submission is reviewed by a maintainer. Meeting the criteria does not guar
 
 ## Listing tiers
 
-| Tier | Review | Placement | Website link |
-| --- | --- | --- | --- |
-| **Standard** (free) | 5–7 days | GitHub list and `bestmcpservers.ai/servers/<slug>` | `rel="nofollow"` |
-| **Verified** (free with badge) | Same day | Verified highlight on bestmcpservers.ai | dofollow |
-| **Featured** (paid) | Same day | Pinned at the top of the category and homepage | See [Featured listings](https://bestmcpservers.ai/submit#featured) |
+| Tier | Review | Placement |
+| --- | --- | --- |
+| **Standard** (free) | 5–7 days | GitHub list and `bestmcpservers.ai/servers/<slug>` |
+| **Verified** (free with badge) | Same day | Verified badge and highlight on bestmcpservers.ai, priority placement |
+| **Featured** (paid) | Same day | Pinned at the top of the category and homepage. See [Featured listings](https://bestmcpservers.ai/submit#featured) |
 
 Standard listings need 50 or more GitHub stars, or an established official vendor. Early-stage working MCP servers under 50 stars, and brand-new hosted SaaS MCPs, can qualify for review by placing the **Listed on BestMCPServers.ai** badge on the website footer or MCP docs page and providing `badge_url`.
 
 ## Badge for your site or README
 
-Add this badge to your website footer, MCP docs page, or GitHub README to request Verified review and a dofollow website link:
+Add this badge to your website footer, MCP docs page, or GitHub README to request Verified review, a Verified highlight, and priority placement:
 
 [![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
 

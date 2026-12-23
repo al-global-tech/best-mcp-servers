@@ -39,8 +39,8 @@ Established official vendor servers can qualify without the 50-star threshold.
 
 | Tier | Cost | Review | What you get |
 | --- | --- | --- | --- |
-| **Standard** | Free | 5–7 days | Listed in this GitHub repo and at `https://bestmcpservers.ai/servers/<slug>`. Website link uses `rel="nofollow"`. Needs 50+ GitHub stars or established official vendor status. |
-| **Verified** | Free with badge | Same day | Same-day review, Verified highlight on bestmcpservers.ai, and a **dofollow** website link. Also the path for working early-stage servers under 50 stars. |
+| **Standard** | Free | 5–7 days | Listed in this GitHub repo and at `https://bestmcpservers.ai/servers/<slug>`. Needs 50+ GitHub stars or established official vendor status. |
+| **Verified** | Free with badge | Same day | Same-day review, Verified badge and highlight on bestmcpservers.ai, and priority placement. Also the path for working early-stage servers under 50 stars. |
 | **Featured** | Paid | Same day | Same-day review and pinned Featured placement at the top of the category and homepage on bestmcpservers.ai. Badge not required. Details: [bestmcpservers.ai/submit#featured](https://bestmcpservers.ai/submit#featured). |
 
 To request Verified, add the badge to your website footer, MCP docs, or GitHub README and include `badge_url` in the submission.
@@ -63,7 +63,7 @@ HTML for a website footer or docs page:
 </a>
 ```
 
-To link straight to the listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`. Keep the link dofollow if you want Verified.
+To link straight to the listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`.
 
 ## Automated checks
 

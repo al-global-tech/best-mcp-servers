@@ -99,7 +99,7 @@ body:
       label: Requested listing tier
       options:
         - Standard (free, 5–7 day review, 50+ stars or established official vendor)
-        - Verified (free with badge, same-day review, dofollow link)
+        - Verified (free with badge, same-day review, Verified highlight)
         - Featured (paid, same-day review, pinned placement)
     validations:
       required: true

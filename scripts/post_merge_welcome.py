@@ -91,7 +91,7 @@ def build_comment(entries):
         ]
         if tier == "standard":
             lines += [
-                "To upgrade from Standard to Verified (same-day highlight and a dofollow website link), place this badge on your website footer, MCP docs page, or GitHub README, then open an update issue with the `badge_url`.",
+                "To upgrade from Standard to Verified (same-day review, a Verified highlight on bestmcpservers.ai, and priority placement), place this badge on your website footer, MCP docs page, or GitHub README, then open an update issue with the `badge_url`.",
                 "",
                 "Markdown:",
                 "",
