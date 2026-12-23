@@ -15,11 +15,11 @@ from listing_checks import listing_tier, load_json  # noqa: E402
 SITE = "https://bestmcpservers.ai"
 FEATURED = "https://bestmcpservers.ai/submit#featured"
 MARKER = "<!-- best-mcp-servers:post-merge-welcome -->"
-BADGE_MD = "[![Listed on BestMCPServers.ai](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)"
+BADGE_MD = "[![BestMCPServers](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)"
 BADGE_HTML = (
     '<a href="https://bestmcpservers.ai">'
     '<img src="https://bestmcpservers.ai/badges/listed-light.svg" '
-    'alt="Listed on BestMCPServers.ai" width="179" height="38" /></a>'
+    'alt="BestMCPServers" width="179" height="38" /></a>'
 )
 
 

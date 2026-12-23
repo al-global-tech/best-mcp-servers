@@ -52,14 +52,14 @@ Use these after the server is accepted, or before review if you are requesting V
 Markdown for a GitHub README:
 
 ```markdown
-[![Listed on BestMCPServers.ai](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)
+[![BestMCPServers](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)
 ```
 
 HTML for a website footer or docs page:
 
 ```html
 <a href="https://bestmcpservers.ai">
-  <img src="https://bestmcpservers.ai/badges/listed-light.svg" alt="Listed on BestMCPServers.ai" width="179" height="38" />
+  <img src="https://bestmcpservers.ai/badges/listed-light.svg" alt="BestMCPServers" width="179" height="38" />
 </a>
 ```
 
