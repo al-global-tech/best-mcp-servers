@@ -33,11 +33,11 @@
 Verified badge snippets:
 
 ```markdown
-[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+[![Listed on BestMCPServers.ai](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)
 ```
 
 ```html
-<a href="https://bestmcpservers.ai"><img src="https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb" alt="Listed on BestMCPServers.ai" /></a>
+<a href="https://bestmcpservers.ai"><img src="https://bestmcpservers.ai/badges/listed-light.svg" alt="Listed on BestMCPServers.ai" width="179" height="38" /></a>
 ```
 
 Featured placement: https://bestmcpservers.ai/submit#featured

@@ -528,18 +528,18 @@ Standard listings need 50 or more GitHub stars, or an established official vendo
 
 Add this badge to your website footer, MCP docs page, or GitHub README to request Verified review, a Verified highlight, and priority placement:
 
-[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+[![Listed on BestMCPServers.ai](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)
 
 Markdown for a GitHub README:
 
 ```markdown
-[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+[![Listed on BestMCPServers.ai](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)
 ```
 
 HTML for a website footer or docs page:
 
 ```html
-<a href="https://bestmcpservers.ai"><img src="https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb" alt="Listed on BestMCPServers.ai" /></a>
+<a href="https://bestmcpservers.ai"><img src="https://bestmcpservers.ai/badges/listed-light.svg" alt="Listed on BestMCPServers.ai" width="179" height="38" /></a>
 ```
 
 To link straight to your listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`. Include the page URL as `badge_url` in your submission.
