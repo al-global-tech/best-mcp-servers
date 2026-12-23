@@ -5,26 +5,26 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **86 servers** (67 official vendor servers and 19 community servers). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **257 servers** (119 official vendor servers and 138 community servers). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
 ## Contents
 
-- [Developer Tools](#developer-tools) (19)
-- [Databases](#databases) (10)
-- [Productivity & Project Management](#productivity--project-management) (10)
-- [Search & Research](#search--research) (10)
-- [Browser Automation](#browser-automation) (6)
-- [Cloud & DevOps](#cloud--devops) (6)
-- [AI & Agents](#ai--agents) (5)
-- [Files & Documents](#files--documents) (5)
-- [Monitoring & Observability](#monitoring--observability) (5)
-- [Design, Image & Media](#design-image--media) (4)
-- [Finance & Payments](#finance--payments) (3)
-- [Communication & Messaging](#communication--messaging) (1)
-- [Maps, Travel & Weather](#maps-travel--weather) (1)
-- [Security](#security) (1)
+- [Developer Tools](#developer-tools) (30)
+- [Databases](#databases) (27)
+- [Cloud & DevOps](#cloud--devops) (26)
+- [Design, Image & Media](#design-image--media) (24)
+- [AI & Agents](#ai--agents) (22)
+- [Productivity & Project Management](#productivity--project-management) (20)
+- [Browser Automation](#browser-automation) (19)
+- [Search & Research](#search--research) (19)
+- [Finance & Payments](#finance--payments) (18)
+- [Security](#security) (16)
+- [Communication & Messaging](#communication--messaging) (12)
+- [Monitoring & Observability](#monitoring--observability) (12)
+- [Files & Documents](#files--documents) (9)
+- [Maps, Travel & Weather](#maps-travel--weather) (3)
 - [How to submit](#how-to-submit)
 - [Listing tiers](#listing-tiers)
 - [Badge for your site or README](#badge-for-your-site-or-readme)
@@ -42,15 +42,26 @@ Code, docs and repo tooling for coding agents. [See this category on bestmcpserv
 - **[Mobile Next MCP](https://bestmcpservers.ai/servers/mobile-mcp)** · [GitHub](https://github.com/mobile-next/mobile-mcp) · ★ 11,330 — Automate iOS and Android emulators, simulators and real devices.
 - **[XcodeBuildMCP](https://bestmcpservers.ai/servers/xcodebuildmcp)** · [GitHub](https://github.com/cameroncooke/XcodeBuildMCP) · ★ 6,648 — Build and run iOS and macOS projects from your coding agent.
 - **[CocoIndex Code](https://bestmcpservers.ai/servers/cocoindex-code)** · `Official` · [GitHub](https://github.com/cocoindex-io/cocoindex-code) · ★ 3,009 — AST-based semantic code search for coding agents.
+- **[Ios Simulator MCP](https://github.com/joshuayoes/ios-simulator-mcp)** · [GitHub](https://github.com/joshuayoes/ios-simulator-mcp) · ★ 2,247 — MCP server for interacting with the iOS simulator.
 - **[Microsoft Learn MCP](https://bestmcpservers.ai/servers/microsoft-learn)** · `Official` · [GitHub](https://github.com/MicrosoftDocs/mcp) · ★ 2,045 — Official Microsoft documentation for your AI assistant, no key needed.
 - **[MATLAB MCP](https://bestmcpservers.ai/servers/matlab)** · `Official` · [GitHub](https://github.com/matlab/matlab-mcp-server) · ★ 1,958 — Run MATLAB from AI applications.
 - **[WinDbg MCP](https://bestmcpservers.ai/servers/windbg)** · [GitHub](https://github.com/svnscha/mcp-windbg) · ★ 1,695 — Crash dump analysis and debugging with WinDbg.
 - **[Testkube MCP](https://bestmcpservers.ai/servers/testkube)** · `Official` · [GitHub](https://github.com/kubeshop/testkube) · ★ 1,692 (parent repo) — Create, run and analyze tests through your agent.
+- **[Garmin MCP](https://github.com/Taxuspt/garmin_mcp)** · [GitHub](https://github.com/Taxuspt/garmin_mcp) · ★ 1,669 — MCP server to access Garmin data.
+- **[Aseprite MCP](https://github.com/diivi/aseprite-mcp)** · [GitHub](https://github.com/diivi/aseprite-mcp) · ★ 1,262 — MCP server for interacting with the Aseprite API.
 - **[Ref](https://bestmcpservers.ai/servers/ref-tools)** · `Official` · [GitHub](https://github.com/ref-tools/ref-tools-mcp) · ★ 1,190 — Token-efficient documentation search for coding agents.
+- **[Comsol Multiphysics MCP](https://github.com/wjc9011/COMSOL_Multiphysics_MCP)** · [GitHub](https://github.com/wjc9011/COMSOL_Multiphysics_MCP) · ★ 1,105 — Model Context Protocol (MCP) server for Comsol Multiphysics MCP.
 - **[Octocode](https://bestmcpservers.ai/servers/octocode)** · [GitHub](https://github.com/bgauryy/octocode-mcp) · ★ 984 — Answer code questions with sources: callers, PRs and advisories.
+- **[Mcp Handler MCP](https://github.com/vercel-labs/mcp-handler)** · [GitHub](https://github.com/vercel-labs/mcp-handler) · ★ 719 — Easily spin up an MCP Server on Next.js, Nuxt, Svelte, and more.
+- **[Arcticdb MCP](https://github.com/YMuskrat/arcticdb_mcp)** · [GitHub](https://github.com/YMuskrat/arcticdb_mcp) · ★ 705 — MCP server for ArcticDB.
 - **[SonarQube MCP](https://bestmcpservers.ai/servers/sonarqube)** · `Official` · [GitHub](https://github.com/SonarSource/sonarqube-mcp-server) · ★ 702 — Code quality and security analysis from SonarQube in your agent.
+- **[Things MCP](https://github.com/hald/things-mcp)** · [GitHub](https://github.com/hald/things-mcp) · ★ 668 — Things.app MCP Server.
+- **[Openapi Mcp Generator MCP](https://github.com/harsha-iiiv/openapi-mcp-generator)** · [GitHub](https://github.com/harsha-iiiv/openapi-mcp-generator) · ★ 654 — A tool that converts OpenAPI specifications to MCP server.
+- **[Camoufox Reverse MCP](https://github.com/WhiteNightShadow/camoufox-reverse-mcp)** · [GitHub](https://github.com/WhiteNightShadow/camoufox-reverse-mcp) · ★ 620 — 反检测浏览器 MCP Server | 39 个 JS 逆向工具 + C++ 引擎层 JSVMP 指纹追踪.
+- **[Lean Lsp MCP](https://github.com/oOo0oOo/lean-lsp-mcp)** · [GitHub](https://github.com/oOo0oOo/lean-lsp-mcp) · ★ 589 — Lean Theorem Prover MCP.
 - **[Postman MCP](https://bestmcpservers.ai/servers/postman)** · `Official` · [GitHub](https://github.com/postmanlabs/postman-mcp-server) · ★ 338 — Connect agents to Postman workspaces, collections and specs.
 - **[Apollo MCP](https://bestmcpservers.ai/servers/apollo)** · `Official` · [GitHub](https://github.com/apollographql/apollo-mcp-server) · ★ 323 — Expose GraphQL operations as MCP tools.
+- **[Appwrite MCP](https://github.com/appwrite/mcp)** · `Official` · [GitHub](https://github.com/appwrite/mcp) · ★ 72 — Appwrite’s MCP server. Operating your backend has never been easier.
 - **[Wix MCP](https://bestmcpservers.ai/servers/wix)** · `Official` · [GitHub](https://github.com/wix/wix-mcp) · ★ 16 — Search Wix docs, write Wix code and call APIs on Wix sites.
 - **[TranscriptFetch](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp)** · `Official` · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · ★ 15 — One transcript API for YouTube, TikTok and Instagram, from one video to whole channels.
 - **[API.market MCP Gateway](https://api.market/mcp)** · `Official` · [Vendor docs](https://api.market/mcp) — Hosted remote MCP server giving AI agents access to the API.market catalog of 3,110+ APIs and 15,100+ tools across 44 categories.
@@ -60,16 +71,120 @@ Code, docs and repo tooling for coding agents. [See this category on bestmcpserv
 
 Query and manage Postgres, MySQL, MongoDB, vector stores and more. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/databases).
 
+- **[Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp)** · [GitHub](https://github.com/DeusData/codebase-memory-mcp) · ★ 50,300 — Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware.
 - **[MCP Toolbox for Databases](https://bestmcpservers.ai/servers/mcp-toolbox)** · `Official` · [GitHub](https://github.com/googleapis/mcp-toolbox) · ★ 17,224 — Open-source MCP server connecting agents to enterprise databases.
+- **[Bla MCP](https://github.com/qybaihe/bla)** · [GitHub](https://github.com/qybaihe/bla) · ★ 9,188 — BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors &.
+- **[Codegraphcontext MCP](https://github.com/CodeGraphContext/CodeGraphContext)** · [GitHub](https://github.com/CodeGraphContext/CodeGraphContext) · ★ 4,506 — An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.
 - **[DBHub](https://bestmcpservers.ai/servers/dbhub)** · [GitHub](https://github.com/bytebase/dbhub) · ★ 4,131 — A minimal, token-efficient MCP gateway for SQL databases.
+- **[Postgres MCP](https://github.com/crystaldba/postgres-mcp)** · `Official` · [GitHub](https://github.com/crystaldba/postgres-mcp) · ★ 3,561 — Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents.
 - **[Supabase MCP](https://bestmcpservers.ai/servers/supabase)** · `Official` · [GitHub](https://github.com/supabase/mcp) · ★ 3,056 — Manage Supabase projects, tables and config from your AI assistant.
+- **[Mcp Memory Service MCP](https://github.com/doobidoo/mcp-memory-service)** · [GitHub](https://github.com/doobidoo/mcp-memory-service) · ★ 2,231 — Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.
 - **[pg-aiguide](https://bestmcpservers.ai/servers/pg-aiguide)** · `Official` · [GitHub](https://github.com/timescale/pg-aiguide) · ★ 1,894 — AI-optimized PostgreSQL expertise for coding assistants.
+- **[Mysql MCP](https://github.com/designcomputer/mysql_mcp_server)** · [GitHub](https://github.com/designcomputer/mysql_mcp_server) · ★ 1,431 — A Model Context Protocol (MCP) server that enables secure interaction with MySQL databases.
+- **[Safe Anything MCP](https://github.com/erkamyaman/safe-anything)** · [GitHub](https://github.com/erkamyaman/safe-anything) · ★ 1,344 — Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and.
+- **[Power BI Modeling MCP](https://github.com/microsoft/powerbi-modeling-mcp)** · `Official` · [GitHub](https://github.com/microsoft/powerbi-modeling-mcp) · ★ 1,341 — Official Microsoft MCP server for authoring and modifying Power BI semantic models.
 - **[MongoDB MCP](https://bestmcpservers.ai/servers/mongodb)** · `Official` · [GitHub](https://github.com/mongodb-js/mongodb-mcp-server) · ★ 1,171 — Interact with MongoDB databases and MongoDB Atlas.
+- **[Mcp Sequential Thinking MCP](https://github.com/arben-adm/mcp-sequential-thinking)** · [GitHub](https://github.com/arben-adm/mcp-sequential-thinking) · ★ 961 — Local MCP work notes with persistent sessions, decisions, evidence and resumable tasks.
 - **[ClickHouse MCP](https://bestmcpservers.ai/servers/clickhouse)** · `Official` · [GitHub](https://github.com/ClickHouse/mcp-clickhouse) · ★ 929 — Run queries and explore schemas in ClickHouse.
+- **[Elasticsearch MCP](https://github.com/elastic/mcp-server-elasticsearch)** · `Official` · [GitHub](https://github.com/elastic/mcp-server-elasticsearch) · ★ 752 — Model Context Protocol (MCP) server for Elasticsearch MCP.
 - **[Neon MCP](https://bestmcpservers.ai/servers/neon)** · `Official` · [GitHub](https://github.com/neondatabase/mcp-server-neon) · ★ 672 — Manage Neon Postgres projects, branches and migrations in natural language.
 - **[Redis MCP](https://bestmcpservers.ai/servers/redis)** · `Official` · [GitHub](https://github.com/redis/mcp-redis) · ★ 648 — A natural language interface for managing and searching data in Redis.
+- **[dbt MCP](https://github.com/dbt-labs/dbt-mcp)** · `Official` · [GitHub](https://github.com/dbt-labs/dbt-mcp) · ★ 629 — Official dbt Labs MCP server for querying the dbt Semantic Layer, Discovery API, and running dbt CLI workflows.
+- **[Apple Health MCP](https://github.com/neiltron/apple-health-mcp)** · [GitHub](https://github.com/neiltron/apple-health-mcp) · ★ 583 — Local-first Apple Health MCP server. Lets AI assistants answer questions about your sleep, workouts, activity and heart data from a local export.
 - **[DuckDB / MotherDuck MCP](https://bestmcpservers.ai/servers/motherduck)** · `Official` · [GitHub](https://github.com/motherduckdb/mcp-server-motherduck) · ★ 547 — SQL analytics on DuckDB, S3-hosted databases and MotherDuck.
+- **[Doris MCP](https://github.com/apache/doris-mcp-server)** · `Official` · [GitHub](https://github.com/apache/doris-mcp-server) · ★ 363 — Apache Doris MCP Server.
 - **[Neo4j MCP](https://bestmcpservers.ai/servers/neo4j)** · `Official` · [GitHub](https://github.com/neo4j/mcp) · ★ 310 — Explore your graph schema and run Cypher through your assistant.
+- **[Fabric Rti MCP](https://github.com/microsoft/fabric-rti-mcp)** · `Official` · [GitHub](https://github.com/microsoft/fabric-rti-mcp) · ★ 136 — MCP server for Fabric Real-Time Intelligence (https://aka.ms/fabricrti) supporting tools for Eventhouse (https://aka.ms/eventhouse), Azure Data Explorer (https://aka.ms/adx.
+- **[Postgres MCP](https://github.com/microsoft/postgres-mcp)** · `Official` · [GitHub](https://github.com/microsoft/postgres-mcp) · ★ 107 — Model Context Protocol (MCP) server for Postgres MCP.
+- **[Pinecone MCP](https://github.com/pinecone-io/pinecone-mcp)** · `Official` · [GitHub](https://github.com/pinecone-io/pinecone-mcp) · ★ 73 — Connect your Pinecone projects to Cursor, Claude, and other AI assistants.
+- **[Upstash MCP](https://github.com/upstash/mcp-server)** · `Official` · [GitHub](https://github.com/upstash/mcp-server) · ★ 62 — Official Upstash MCP server for managing serverless Redis databases, backups, and operations via natural language.
+
+## Cloud & DevOps
+
+Kubernetes, Terraform, cloud providers and deployment. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/cloud-devops).
+
+- **[Openshorts MCP](https://bestmcpservers.ai/servers/openshorts)** · [GitHub](https://github.com/mutonby/openshorts) · ★ 10,793 — Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use.
+- **[AWS MCP Servers](https://github.com/awslabs/mcp)** · `Official` · [GitHub](https://github.com/awslabs/mcp) · ★ 10,061 — Official AWS open-source collection of Model Context Protocol servers for AWS services, documentation, CDK, and cloud operations.
+- **[Cloudflare MCP](https://bestmcpservers.ai/servers/cloudflare)** · `Official` · [GitHub](https://github.com/cloudflare/mcp-server-cloudflare) · ★ 4,532 — Cloudflare's family of remote MCP servers for managing your account.
+- **[Firebase MCP](https://bestmcpservers.ai/servers/firebase)** · `Official` · [GitHub](https://github.com/firebase/firebase-tools) · ★ 4,505 (parent repo) — Work with Firebase projects and your app's codebase from AI tools.
+- **[Azure MCP](https://bestmcpservers.ai/servers/azure)** · `Official` · [GitHub](https://github.com/microsoft/mcp) · ★ 3,937 (parent repo) — All Azure MCP tools in a single server.
+- **[Kubernetes MCP Server](https://bestmcpservers.ai/servers/kubernetes-mcp-server)** · [GitHub](https://github.com/containers/kubernetes-mcp-server) · ★ 2,320 — A flexible Kubernetes and OpenShift MCP server.
+- **[Azure DevOps MCP](https://github.com/microsoft/azure-devops-mcp)** · `Official` · [GitHub](https://github.com/microsoft/azure-devops-mcp) · ★ 2,122 — Official Microsoft MCP server for Azure DevOps work items, repositories, pull requests, builds, and pipelines.
+- **[Anysearch MCP](https://github.com/anysearch-ai/anysearch-mcp-server)** · [GitHub](https://github.com/anysearch-ai/anysearch-mcp-server) · ★ 2,049 — Unified real-time search MCP server supporting general web search, vertical domain search, parallel batch search, and full-page URL content extraction.
+- **[Rust Blender MCP](https://github.com/EL4CTEO/rust-blender-mcp)** · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) · ★ 1,718 — Blender MCP, in Rust. 20x faster tool calls.
+- **[Kubernetes MCP](https://github.com/Flux159/mcp-server-kubernetes)** · [GitHub](https://github.com/Flux159/mcp-server-kubernetes) · ★ 1,622 — MCP Server for kubernetes management commands.
+- **[Terraform MCP](https://bestmcpservers.ai/servers/terraform)** · `Official` · [GitHub](https://github.com/hashicorp/terraform-mcp-server) · ★ 1,565 — Terraform Registry and HCP Terraform integration for IaC workflows.
+- **[Unifi MCP](https://github.com/sirkirby/unifi-mcp)** · [GitHub](https://github.com/sirkirby/unifi-mcp) · ★ 1,475 — MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access.
+- **[Search2ai MCP](https://github.com/fatwang2/search2ai)** · [GitHub](https://github.com/fatwang2/search2ai) · ★ 1,296 — Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library.
+- **[Devnors Data MCP](https://github.com/DevnorsAI/devnors-data-mcp)** · [GitHub](https://github.com/DevnorsAI/devnors-data-mcp) · ★ 978 — MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws.
+- **[Kubectl MCP](https://github.com/rohitg00/kubectl-mcp-server)** · [GitHub](https://github.com/rohitg00/kubectl-mcp-server) · ★ 978 — Published in CNCF Landscape: A MCP server for Kubernetes.
+- **[Gcloud MCP](https://github.com/googleapis/gcloud-mcp)** · `Official` · [GitHub](https://github.com/googleapis/gcloud-mcp) · ★ 970 — gcloud MCP server.
+- **[Docker MCP](https://github.com/ckreiling/mcp-server-docker)** · [GitHub](https://github.com/ckreiling/mcp-server-docker) · ★ 764 — MCP server for Docker.
+- **[Cloud Run MCP](https://github.com/GoogleCloudPlatform/cloud-run-mcp)** · `Official` · [GitHub](https://github.com/GoogleCloudPlatform/cloud-run-mcp) · ★ 649 — MCP server to deploy apps to Cloud Run.
+- **[Argocd MCP](https://github.com/argoproj-labs/mcp-for-argocd)** · [GitHub](https://github.com/argoproj-labs/mcp-for-argocd) · ★ 623 — An implementation of Model Context Protocol (MCP) server for Argo CD.
+- **[Oracle Cloud Infrastructure MCP](https://github.com/oracle/mcp)** · `Official` · [GitHub](https://github.com/oracle/mcp) · ★ 497 — Official Oracle MCP servers for querying and operating Oracle Cloud Infrastructure resources and APIs.
+- **[Render MCP](https://github.com/render-oss/render-mcp-server)** · `Official` · [GitHub](https://github.com/render-oss/render-mcp-server) · ★ 210 — Official Render MCP server for managing web services, Postgres databases, deployments, and logs on Render.
+- **[Google Kubernetes Engine MCP](https://github.com/GoogleCloudPlatform/gke-mcp)** · `Official` · [GitHub](https://github.com/GoogleCloudPlatform/gke-mcp) · ★ 171 — Official Google Cloud MCP server for inspecting, troubleshooting, and managing Google Kubernetes Engine clusters.
+- **[DigitalOcean MCP](https://bestmcpservers.ai/servers/digitalocean)** · `Official` · [GitHub](https://github.com/digitalocean-labs/mcp-digitalocean) · ★ 143 — Manage DigitalOcean resources through the API in natural language.
+- **[Heroku MCP](https://github.com/heroku/heroku-mcp-server)** · `Official` · [GitHub](https://github.com/heroku/heroku-mcp-server) · ★ 83 — Heroku Platform MCP Server using the Heroku CLI.
+- **[Netlify MCP](https://github.com/netlify/netlify-mcp)** · `Official` · [GitHub](https://github.com/netlify/netlify-mcp) · ★ 77 — Official Netlify MCP server to create, deploy, manage, and inspect Netlify projects and environment variables.
+- **[Prefect MCP](https://github.com/PrefectHQ/prefect-mcp-server)** · `Official` · [GitHub](https://github.com/PrefectHQ/prefect-mcp-server) · ★ 59 — Official Prefect MCP server for inspecting Prefect Cloud and self-hosted flow runs, deployments, and work pools.
+
+## Design, Image & Media
+
+Design tools, image, audio and video.
+
+- **[tldraw MCP](https://bestmcpservers.ai/servers/tldraw)** · `Official` · [GitHub](https://github.com/tldraw/tldraw) · ★ 51,841 (parent repo) — An interactive tldraw canvas for agents, via the MCP app spec.
+- **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** · [GitHub](https://github.com/ahujasid/mcp-for-blender) · ★ 40,925 — Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
+- **[Sculta MCP](https://github.com/wrong-nebula/sculta)** · [GitHub](https://github.com/wrong-nebula/sculta) · ★ 36,653 — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server.
+- **[Drawio MCP](https://github.com/jgraph/drawio-mcp)** · `Official` · [GitHub](https://github.com/jgraph/drawio-mcp) · ★ 6,028 — Model Context Protocol (MCP) server for Drawio MCP.
+- **[Davinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp)** · [GitHub](https://github.com/samuelgursky/davinci-resolve-mcp) · ★ 4,946 — MCP server integration for DaVinci Resolve Studio.
+- **[AntV Chart MCP](https://bestmcpservers.ai/servers/antv-chart)** · [GitHub](https://github.com/antvis/mcp-server-chart) · ★ 4,442 — Generate charts and diagrams with AntV through MCP tools.
+- **[Ableton MCP](https://github.com/ahujasid/ableton-mcp)** · [GitHub](https://github.com/ahujasid/ableton-mcp) · ★ 3,621 — Control Ableton Live with any LLM: create tracks, arrange clips & compose music via MCP.
+- **[Mcp Excalidraw MCP](https://github.com/yctimlin/mcp_excalidraw)** · [GitHub](https://github.com/yctimlin/mcp_excalidraw) · ★ 2,777 — MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.
+- **[Figma MCP](https://bestmcpservers.ai/servers/figma)** · `Official` · [GitHub](https://github.com/figma/mcp-server-guide) · ★ 2,629 — Give coding agents design context from your Figma files.
+- **[Minimax MCP](https://github.com/MiniMax-AI/MiniMax-MCP)** · [GitHub](https://github.com/MiniMax-AI/MiniMax-MCP) · ★ 1,620 — Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation APIs.
+- **[Drawio MCP](https://github.com/lgazo/drawio-mcp-server)** · [GitHub](https://github.com/lgazo/drawio-mcp-server) · ★ 1,512 — Draw.io Model Context Protocol (MCP) Server.
+- **[Claude Code Frontend Design Toolkit MCP](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit)** · [GitHub](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit) · ★ 1,478 — Everything I've found that actually makes Claude Code output better-looking frontends. Skills, plugins, MCP servers, CLAUDE.md tricks.
+- **[Awwwards MCP](https://github.com/INSANE0777/Awwwards-mcp)** · [GitHub](https://github.com/INSANE0777/Awwwards-mcp) · ★ 1,388 — Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real.
+- **[Lightswind UI Library MCP](https://github.com/codingstella/Lightswind-UI-Library)** · [GitHub](https://github.com/codingstella/Lightswind-UI-Library) · ★ 1,300 — Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as.
+- **[Anymd MCP](https://bestmcpservers.ai/servers/anymd)** · [GitHub](https://github.com/SylphxAI/anymd) · ★ 1,105 — Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, transcripts). A fast Rust.
+- **[Godot Mcp Native MCP](https://github.com/yurineko73/Godot-MCP-Native)** · [GitHub](https://github.com/yurineko73/Godot-MCP-Native) · ★ 913 — 一款支持godot开源引擎的的mcp插件，支持常见godot引擎操作，使用Godot原生实现MCPServer，无需安装依赖，开箱即用，支持多种AI工具调用。An MCP plugin that supports the open-source Godot engine, enabling common Godot engine.
+- **[Blueprint MCP](https://github.com/ArcadeAI/blueprint-mcp)** · [GitHub](https://github.com/ArcadeAI/blueprint-mcp) · ★ 733 — Diagram generation for understanding codebases and system architecture using Nano Banana Pro.
+- **[Premiere Pro MCP](https://github.com/leancoderkavy/premiere-pro-mcp)** · [GitHub](https://github.com/leancoderkavy/premiere-pro-mcp) · ★ 692 — Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.
+- **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** · `Official` · [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) · ★ 676 (parent repo) — Create motion-graphics scenes and edit local video footage from a coding agent over stdio MCP.
+- **[Youtube Transcript MCP](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript)** · [GitHub](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) · ★ 621 — This is an MCP server that allows you to directly download transcripts of YouTube videos.
+- **[Godot MCP](https://github.com/tugcantopaloglu/godot-mcp)** · [GitHub](https://github.com/tugcantopaloglu/godot-mcp) · ★ 570 — MCP server for full Godot 4.x engine control: 162 tools for AI-driven game development (GDScript and C#/.NET). Tested with Godot 4.7.
+- **[Comfy MCP](https://github.com/Comfy-Org/comfy-mcp)** · `Official` · [GitHub](https://github.com/Comfy-Org/comfy-mcp) · ★ 429 — Local MCP server for ComfyUI — run your local ComfyUI from AI agents.
+- **[Cloudinary MCP](https://github.com/cloudinary/mcp)** · `Official` · [GitHub](https://github.com/cloudinary/mcp) · ★ 1 — Cloudinary MCP Server.
+- **[MakeAIVideo MCP](https://github.com/makeaivideo-ai/mcp)** · `Official` · [GitHub](https://github.com/makeaivideo-ai/mcp) · ★ 0 — Official MakeAIVideo MCP server for generating AI videos with scripts, voiceovers, talking avatars, captions, and social publishing.
+
+## AI & Agents
+
+Model APIs, agent frameworks and orchestration. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/ai-llm).
+
+- **[Knowledge Graph Memory](https://bestmcpservers.ai/servers/mcp-memory)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — Persistent memory for Claude using a local knowledge graph.
+- **[Sequential Thinking](https://bestmcpservers.ai/servers/mcp-sequential-thinking)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — A tool for structured, reflective step-by-step problem solving.
+- **[Screenpipe MCP](https://bestmcpservers.ai/servers/screenpipe)** · `Official` · [GitHub](https://github.com/screenpipe/screenpipe) · ★ 22,765 (parent repo) — Search your screen recordings and audio transcriptions with AI.
+- **[Windows MCP](https://github.com/CursorTouch/Windows-MCP)** · [GitHub](https://github.com/CursorTouch/Windows-MCP) · ★ 13,172 — MCP Server for Computer Use in Windows.
+- **[Basic Memory](https://bestmcpservers.ai/servers/basic-memory)** · [GitHub](https://github.com/basicmachines-co/basic-memory) · ★ 4,931 — Local-first, Markdown-based knowledge graph shared by you and your AI.
+- **[Mcp Brasil MCP](https://github.com/Mcp-Brasil/mcp-brasil)** · [GitHub](https://github.com/Mcp-Brasil/mcp-brasil) · ★ 1,906 — MCP Server para 70 APIs públicas brasileiras.
+- **[Jupyter MCP](https://github.com/datalayer/jupyter-mcp-server)** · [GitHub](https://github.com/datalayer/jupyter-mcp-server) · ★ 1,350 — Model Context Protocol (MCP) Server for Jupyter.
+- **[Unreal MCP](https://github.com/ChiR24/Unreal_mcp)** · [GitHub](https://github.com/ChiR24/Unreal_mcp) · ★ 1,128 — EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9: levels, Blueprints, UI, materials, effects and more.
+- **[SSH MCP](https://github.com/tufantunc/ssh-mcp)** · [GitHub](https://github.com/tufantunc/ssh-mcp) · ★ 977 — MCP server exposing SSH control for Linux servers via Model Context Protocol.
+- **[Next Devtools MCP](https://github.com/vercel/next-devtools-mcp)** · `Official` · [GitHub](https://github.com/vercel/next-devtools-mcp) · ★ 839 — Next.js Development for Coding Agent.
+- **[Fetch MCP](https://github.com/zcaceres/fetch-mcp)** · [GitHub](https://github.com/zcaceres/fetch-mcp) · ★ 837 — A flexible HTTP fetching Model Context Protocol server.
+- **[Cad MCP](https://github.com/daobataotie/CAD-MCP)** · [GitHub](https://github.com/daobataotie/CAD-MCP) · ★ 804 — CAD MCP Server.
+- **[Feishu MCP](https://github.com/cso1z/Feishu-MCP)** · [GitHub](https://github.com/cso1z/Feishu-MCP) · ★ 758 — Feishu / Lark 飞书文档与任务管理工具，支持 MCP 服务器和 CLI + Skill 两种使用方式，可无缝集成 Cursor、Claude Code、Cline 等 AI 编码工具.
+- **[Proxmoxmcp Plus MCP](https://bestmcpservers.ai/servers/proxmoxmcp-plus)** · [GitHub](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) · ★ 711 — Use MCP and OpenAPI to safely control Proxmox VE VMs, LXCs, backups, and snapshots from LLMs and AI agents.
+- **[Coolify MCP](https://github.com/StuMason/coolify-mcp)** · [GitHub](https://github.com/StuMason/coolify-mcp) · ★ 629 — MCP server for Coolify — 42 optimized tools for managing self-hosted PaaS through AI assistants.
+- **[Anki MCP](https://github.com/ankimcp/anki-mcp-server)** · [GitHub](https://github.com/ankimcp/anki-mcp-server) · ★ 625 — A Model Context Protocol (MCP) server that enables AI assistants to interact with Anki, the spaced repetition flashcard application.
+- **[Jev MCP](https://github.com/jkudish/jev-mcp)** · [GitHub](https://github.com/jkudish/jev-mcp) · ★ 608 — Fast, cheap, typed judgments from TypeSafe's Jev model, as MCP tools.
+- **[Debug MCP](https://github.com/microsoft/DebugMCP)** · `Official` · [GitHub](https://github.com/microsoft/DebugMCP) · ★ 599 — Gift your VS Code agent a real debugger: breakpoints, stepping, inspection.
+- **[Mcp Sequentialthinking Tools MCP](https://github.com/spences10/mcp-sequentialthinking-tools)** · [GitHub](https://github.com/spences10/mcp-sequentialthinking-tools) · ★ 588 — An adaptation of the MCP Sequential Thinking Server to guide tool usage. This server provides recommendations for which MCP tools would be most effective at each stage.
+- **[Hugging Face MCP](https://bestmcpservers.ai/servers/hugging-face)** · `Official` · [GitHub](https://github.com/huggingface/hf-mcp-server) · ★ 330 — Connect your LLM to the Hugging Face Hub and Gradio apps.
+- **[Copilot Studio MCP](https://github.com/microsoft/copilot-studio-mcp)** · `Official` · [GitHub](https://github.com/microsoft/copilot-studio-mcp) · ★ 49 — Model Context Protocol (MCP) server for Copilot Studio MCP.
+- **[Mdk MCP](https://github.com/SAP/mdk-mcp-server)** · `Official` · [GitHub](https://github.com/SAP/mdk-mcp-server) · ★ 39 — Model Context Protocol (MCP) server for AI-assisted development ("vibe coding") of MDK applications.
 
 ## Productivity & Project Management
 
@@ -78,28 +193,23 @@ Notes, tasks, calendars and project tools. [See this category on bestmcpservers.
 - **[Time MCP](https://bestmcpservers.ai/servers/mcp-time)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — Current time and timezone conversion for LLMs.
 - **[Home Assistant MCP (ha-mcp)](https://bestmcpservers.ai/servers/home-assistant)** · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · ★ 8,426 — Configure and automate Home Assistant with AI assistants.
 - **[Notion MCP](https://bestmcpservers.ai/servers/notion)** · `Official` · [GitHub](https://github.com/makenotion/notion-mcp-server) · ★ 4,747 — Notion's official hosted MCP server for searching and editing your workspace.
+- **[Gitlab MCP](https://github.com/zereight/gitlab-mcp)** · [GitHub](https://github.com/zereight/gitlab-mcp) · ★ 2,167 — MCP server for GitLab: 294 tools for projects, MRs, issues, pipelines, wikis and more via the GitLab REST/GraphQL API.
+- **[Keeper.sh MCP](https://bestmcpservers.ai/servers/keeper-sh)** · [GitHub](https://github.com/ridafkih/keeper.sh) · ★ 1,513 — Calendar sync tool & universal calendar MCP server. Aggregate, sync and control calendars on Google, Outlook, Office 365, iCloud, CalDAV or ICS.
+- **[Google Calendar MCP](https://github.com/nspady/google-calendar-mcp)** · [GitHub](https://github.com/nspady/google-calendar-mcp) · ★ 1,225 — MCP integration for Google Calendar to manage events.
 - **[Atlassian MCP](https://bestmcpservers.ai/servers/atlassian)** · `Official` · [GitHub](https://github.com/atlassian/atlassian-mcp-server) · ★ 1,215 — Atlassian's cloud-hosted bridge to Jira, Confluence, Bitbucket and more.
+- **[Mcp Notion Server MCP](https://github.com/suekou/mcp-notion-server)** · [GitHub](https://github.com/suekou/mcp-notion-server) · ★ 925 — A Model Context Protocol server for connecting Notion to MCP-compatible clients.
+- **[Obsidian MCP](https://github.com/StevenStavrakis/obsidian-mcp)** · [GitHub](https://github.com/StevenStavrakis/obsidian-mcp) · ★ 758 — A simple MCP server for Obsidian.
+- **[Token Optimizer MCP](https://github.com/ooples/token-optimizer-mcp)** · [GitHub](https://github.com/ooples/token-optimizer-mcp) · ★ 613 — 91.5% fewer tokens on tool output on Headroom's own benchmark, where Headroom removes 61.4%. Separately, the same SWE-bench tasks resolved at 0.71x the cost of plain Claude.
+- **[Todoist MCP](https://github.com/todoist/todoist-mcp)** · `Official` · [GitHub](https://github.com/todoist/todoist-mcp) · ★ 570 — Official Todoist MCP server for managing tasks, projects, labels, and schedules from AI assistants.
 - **[Anytype MCP](https://bestmcpservers.ai/servers/anytype)** · `Official` · [GitHub](https://github.com/anyproto/anytype-mcp) · ★ 559 — Manage your Anytype knowledge base through conversation.
 - **[Zapier MCP](https://bestmcpservers.ai/servers/zapier)** · `Official` · [GitHub](https://github.com/zapier/zapier-mcp) · ★ 470 — Governed access to 10,000+ apps through Zapier.
 - **[Airtable MCP](https://bestmcpservers.ai/servers/airtable)** · [GitHub](https://github.com/domdomegg/airtable-mcp-server) · ★ 456 — Read and write access to Airtable bases.
 - **[Trello MCP](https://bestmcpservers.ai/servers/trello)** · [GitHub](https://github.com/delorenj/mcp-server-trello) · ★ 448 — Full access to Trello boards, cards, lists and checklists.
 - **[monday.com MCP](https://bestmcpservers.ai/servers/monday)** · `Official` · [GitHub](https://github.com/mondaycom/mcp) · ★ 440 — monday.com's framework for connecting agents to your work OS.
+- **[Gemini Cloud Assist MCP](https://github.com/GoogleCloudPlatform/gemini-cloud-assist-mcp)** · `Official` · [GitHub](https://github.com/GoogleCloudPlatform/gemini-cloud-assist-mcp) · ★ 73 — An MCP Server for Gemini Cloud Assist; provides tools to assist with your tasks on GCP.
+- **[Contentful MCP](https://github.com/contentful/contentful-mcp-server)** · `Official` · [GitHub](https://github.com/contentful/contentful-mcp-server) · ★ 64 — MCP (Model Context Protocol) server for the Contentful Management API.
+- **[Sharepoint Embedded MCP](https://github.com/microsoft/SharePoint-Embedded-MCP-Server)** · `Official` · [GitHub](https://github.com/microsoft/SharePoint-Embedded-MCP-Server) · ★ 16 — SharePoint Embedded MCP Server.
 - **[Linear MCP](https://bestmcpservers.ai/servers/linear)** · `Official` · [Vendor docs](https://linear.app/docs/mcp) — Linear's hosted MCP server for finding, creating and updating issues.
-
-## Search & Research
-
-Web search, news and research APIs for agents. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/search).
-
-- **[Exa MCP](https://bestmcpservers.ai/servers/exa)** · `Official` · [GitHub](https://github.com/exa-labs/exa-mcp-server) · ★ 5,331 — Web search, content fetching and multi-step research from Exa.
-- **[arXiv MCP](https://bestmcpservers.ai/servers/arxiv)** · [GitHub](https://github.com/blazickjp/arxiv-mcp-server) · ★ 3,340 — Search, download and read arXiv papers from your agent.
-- **[Bright Data MCP](https://bestmcpservers.ai/servers/brightdata)** · `Official` · [GitHub](https://github.com/brightdata/brightdata-mcp) · ★ 2,805 — Real-time web search, scraping and browser automation.
-- **[Perplexity MCP](https://bestmcpservers.ai/servers/perplexity)** · `Official` · [GitHub](https://github.com/perplexityai/modelcontextprotocol) · ★ 2,693 — Real-time web search, reasoning and research via the Perplexity API Platform.
-- **[Tavily MCP](https://bestmcpservers.ai/servers/tavily)** · `Official` · [GitHub](https://github.com/tavily-ai/tavily-mcp) · ★ 2,518 — Real-time web search, extraction, mapping and crawling.
-- **[Brave Search MCP](https://bestmcpservers.ai/servers/brave-search)** · `Official` · [GitHub](https://github.com/brave/brave-search-mcp-server) · ★ 1,633 — Web, local, image, video and news search from the Brave Search API.
-- **[SearXNG MCP](https://bestmcpservers.ai/servers/searxng)** · [GitHub](https://github.com/ihor-sokoliuk/mcp-searxng) · ★ 1,418 — Privacy-respecting web search through a SearXNG instance.
-- **[YouTube Transcript MCP](https://bestmcpservers.ai/servers/youtube-transcript)** · [GitHub](https://github.com/jkawamoto/mcp-youtube-transcript) · ★ 508 — Fetch YouTube transcripts and metadata for LLM workflows.
-- **[SerpApi MCP](https://bestmcpservers.ai/servers/serpapi)** · `Official` · [GitHub](https://github.com/serpapi/serpapi-mcp) · ★ 196 — Search engine results and data extraction via SerpApi.
-- **[Oxylabs MCP](https://bestmcpservers.ai/servers/oxylabs)** · `Official` · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · ★ 106 — Clean, structured data from any website through Oxylabs.
 
 ## Browser Automation
 
@@ -109,39 +219,106 @@ Drive real browsers and scrape the web from your AI client. [See this category o
 - **[Chrome DevTools MCP](https://bestmcpservers.ai/servers/chrome-devtools)** · `Official` · [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp) · ★ 63,557 — Let coding agents control and inspect a live Chrome browser.
 - **[Playwright MCP](https://bestmcpservers.ai/servers/playwright)** · `Official` · [GitHub](https://github.com/microsoft/playwright-mcp) · ★ 40,989 — Browser automation for agents using structured accessibility snapshots.
 - **[Apify MCP](https://bestmcpservers.ai/servers/apify)** · `Official` · [GitHub](https://github.com/apify/apify-mcp-server) · ★ 20,624 — Web scraping and automation through thousands of Apify Actors.
+- **[Google Maps Scraper MCP](https://github.com/gosom/google-maps-scraper)** · [GitHub](https://github.com/gosom/google-maps-scraper) · ★ 8,937 — Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web.
 - **[Firecrawl MCP](https://bestmcpservers.ai/servers/firecrawl)** · `Official` · [GitHub](https://github.com/firecrawl/firecrawl-mcp-server) · ★ 8,062 — Search, scrape and crawl the web with Firecrawl from any MCP client.
+- **[Design Extract MCP](https://github.com/Manavarya09/design-extract)** · [GitHub](https://github.com/Manavarya09/design-extract) · ★ 5,391 — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters.
+- **[Linkedin MCP](https://github.com/stickerdaniel/linkedin-mcp-server)** · [GitHub](https://github.com/stickerdaniel/linkedin-mcp-server) · ★ 4,593 — Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.
+- **[Dembrandt MCP](https://bestmcpservers.ai/servers/dembrandt)** · [GitHub](https://github.com/dembrandt/dembrandt) · ★ 4,351 — Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.
+- **[Stealth Browser MCP](https://github.com/vibheksoni/stealth-browser-mcp)** · [GitHub](https://github.com/vibheksoni/stealth-browser-mcp) · ★ 3,451 — Stealth browser automation for AI agents over MCP and the Chrome DevTools Protocol: navigation, network hooks, DOM extraction, and pixel-accurate UI cloning.
+- **[Webclaw MCP](https://bestmcpservers.ai/servers/webclaw)** · [GitHub](https://github.com/0xMassi/webclaw) · ★ 2,522 — Fast, local-first web content extraction for LLMs. Scrape, crawl, extract structured data — all from Rust. CLI, REST API, and MCP server.
+- **[Jshook MCP](https://bestmcpservers.ai/servers/jshookmcp)** · [GitHub](https://github.com/vmoranv/jshookmcp) · ★ 2,182 — A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server.
+- **[Fetcher MCP](https://github.com/jae-jae/fetcher-mcp)** · [GitHub](https://github.com/jae-jae/fetcher-mcp) · ★ 1,087 — MCP server for fetch web page content using Playwright headless browser.
+- **[Jina AI MCP](https://github.com/jina-ai/MCP)** · `Official` · [GitHub](https://github.com/jina-ai/MCP) · ★ 944 — Official Jina AI Remote MCP Server.
+- **[Xactions MCP](https://bestmcpservers.ai/servers/xactions)** · [GitHub](https://github.com/nirholas/XActions) · ★ 700 — X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API.
 - **[Firefox DevTools MCP](https://bestmcpservers.ai/servers/firefox-devtools)** · `Official` · [GitHub](https://github.com/mozilla/firefox-devtools-mcp) · ★ 674 — Let AI agents use Firefox for browsing and web development.
+- **[Playwright MCP](https://github.com/oss-invisible/playwright_mcp)** · [GitHub](https://github.com/oss-invisible/playwright_mcp) · ★ 609 — invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser.
+- **[Mcp Pointer MCP](https://github.com/etsd-tech/mcp-pointer)** · [GitHub](https://github.com/etsd-tech/mcp-pointer) · ★ 601 — MCP tool: let you point at DOM elements for your favorite agentic coding tool. Let AI see what you see.
+- **[Fal MCP](https://github.com/fal-ai/fal-mcp)** · `Official` · [GitHub](https://github.com/fal-ai/fal-mcp) · ★ 2 — fal MCP server: generate AI video, images and audio in Claude, ChatGPT, Cursor, Codex and any MCP client. 1,000+ models, browser sign-in, no API key.
 
-## Cloud & DevOps
+## Search & Research
 
-Kubernetes, Terraform, cloud providers and deployment. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/cloud-devops).
+Web search, news and research APIs for agents. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/search).
 
-- **[Cloudflare MCP](https://bestmcpservers.ai/servers/cloudflare)** · `Official` · [GitHub](https://github.com/cloudflare/mcp-server-cloudflare) · ★ 4,532 — Cloudflare's family of remote MCP servers for managing your account.
-- **[Firebase MCP](https://bestmcpservers.ai/servers/firebase)** · `Official` · [GitHub](https://github.com/firebase/firebase-tools) · ★ 4,505 (parent repo) — Work with Firebase projects and your app's codebase from AI tools.
-- **[Azure MCP](https://bestmcpservers.ai/servers/azure)** · `Official` · [GitHub](https://github.com/microsoft/mcp) · ★ 3,937 (parent repo) — All Azure MCP tools in a single server.
-- **[Kubernetes MCP Server](https://bestmcpservers.ai/servers/kubernetes-mcp-server)** · [GitHub](https://github.com/containers/kubernetes-mcp-server) · ★ 2,320 — A flexible Kubernetes and OpenShift MCP server.
-- **[Terraform MCP](https://bestmcpservers.ai/servers/terraform)** · `Official` · [GitHub](https://github.com/hashicorp/terraform-mcp-server) · ★ 1,565 — Terraform Registry and HCP Terraform integration for IaC workflows.
-- **[DigitalOcean MCP](https://bestmcpservers.ai/servers/digitalocean)** · `Official` · [GitHub](https://github.com/digitalocean-labs/mcp-digitalocean) · ★ 143 — Manage DigitalOcean resources through the API in natural language.
+- **[Exa MCP](https://bestmcpservers.ai/servers/exa)** · `Official` · [GitHub](https://github.com/exa-labs/exa-mcp-server) · ★ 5,331 — Web search, content fetching and multi-step research from Exa.
+- **[Paper Search MCP](https://github.com/openags/paper-search-mcp)** · [GitHub](https://github.com/openags/paper-search-mcp) · ★ 3,356 — MCP, CLI, Skills for searching and downloading academic papers from multiple sources like arXiv, PubMed, bioRxiv, etc.
+- **[arXiv MCP](https://bestmcpservers.ai/servers/arxiv)** · [GitHub](https://github.com/blazickjp/arxiv-mcp-server) · ★ 3,340 — Search, download and read arXiv papers from your agent.
+- **[Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp)** · [GitHub](https://github.com/chrisryugj/korean-law-mcp) · ★ 3,026 — 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 23개 도메인, 조례 정비 레이더, 신구조문대비표 | MCP server for Korean law: statutes, precedents and ordinances from.
+- **[Bright Data MCP](https://bestmcpservers.ai/servers/brightdata)** · `Official` · [GitHub](https://github.com/brightdata/brightdata-mcp) · ★ 2,805 — Real-time web search, scraping and browser automation.
+- **[Perplexity MCP](https://bestmcpservers.ai/servers/perplexity)** · `Official` · [GitHub](https://github.com/perplexityai/modelcontextprotocol) · ★ 2,693 — Real-time web search, reasoning and research via the Perplexity API Platform.
+- **[Ripwire MCP](https://github.com/redhat-et/ripwire)** · `Official` · [GitHub](https://github.com/redhat-et/ripwire) · ★ 2,636 — The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases.
+- **[Tavily MCP](https://bestmcpservers.ai/servers/tavily)** · `Official` · [GitHub](https://github.com/tavily-ai/tavily-mcp) · ★ 2,518 — Real-time web search, extraction, mapping and crawling.
+- **[Brave Search MCP](https://bestmcpservers.ai/servers/brave-search)** · `Official` · [GitHub](https://github.com/brave/brave-search-mcp-server) · ★ 1,633 — Web, local, image, video and news search from the Brave Search API.
+- **[Duckduckgo MCP](https://github.com/nickclyde/duckduckgo-mcp-server)** · [GitHub](https://github.com/nickclyde/duckduckgo-mcp-server) · ★ 1,617 — A Model Context Protocol (MCP) server that provides web search capabilities through DuckDuckGo, with additional features for content fetching and parsing.
+- **[SearXNG MCP](https://bestmcpservers.ai/servers/searxng)** · [GitHub](https://github.com/ihor-sokoliuk/mcp-searxng) · ★ 1,418 — Privacy-respecting web search through a SearXNG instance.
+- **[Google Ads MCP](https://github.com/googleads/google-ads-mcp)** · [GitHub](https://github.com/googleads/google-ads-mcp) · ★ 1,343 — Model Context Protocol (MCP) server for Google Ads MCP.
+- **[Mcp Use MCP](https://github.com/Cappybara12/mcp-use)** · [GitHub](https://github.com/Cappybara12/mcp-use) · ★ 1,012 — An AI-powered content workflow that turns RSS feeds and industry discussions into research-backed, SEO-ready content and Reddit ideas.
+- **[Code Index MCP](https://github.com/johnhuang316/code-index-mcp)** · [GitHub](https://github.com/johnhuang316/code-index-mcp) · ★ 1,005 — A Model Context Protocol (MCP) server that helps large language models index, search, and analyze code repositories with minimal setup.
+- **[Reddit Mcp Buddy MCP](https://github.com/karanb192/reddit-mcp-buddy)** · [GitHub](https://github.com/karanb192/reddit-mcp-buddy) · ★ 934 — Clean, LLM-optimized Reddit MCP server. Browse posts, search content, analyze users. No fluff, just Reddit data.
+- **[Claw Orchestrator MCP](https://github.com/Enderfga/claw-orchestrator)** · [GitHub](https://github.com/Enderfga/claw-orchestrator) · ★ 675 — Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write pass. Cross-engine fan-out, councils.
+- **[YouTube Transcript MCP](https://bestmcpservers.ai/servers/youtube-transcript)** · [GitHub](https://github.com/jkawamoto/mcp-youtube-transcript) · ★ 508 — Fetch YouTube transcripts and metadata for LLM workflows.
+- **[SerpApi MCP](https://bestmcpservers.ai/servers/serpapi)** · `Official` · [GitHub](https://github.com/serpapi/serpapi-mcp) · ★ 196 — Search engine results and data extraction via SerpApi.
+- **[Oxylabs MCP](https://bestmcpservers.ai/servers/oxylabs)** · `Official` · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · ★ 106 — Clean, structured data from any website through Oxylabs.
 
-## AI & Agents
+## Finance & Payments
 
-Model APIs, agent frameworks and orchestration. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/ai-llm).
+Payments, accounting and market data.
 
-- **[Knowledge Graph Memory](https://bestmcpservers.ai/servers/mcp-memory)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — Persistent memory for Claude using a local knowledge graph.
-- **[Sequential Thinking](https://bestmcpservers.ai/servers/mcp-sequential-thinking)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — A tool for structured, reflective step-by-step problem solving.
-- **[Screenpipe MCP](https://bestmcpservers.ai/servers/screenpipe)** · `Official` · [GitHub](https://github.com/screenpipe/screenpipe) · ★ 22,765 (parent repo) — Search your screen recordings and audio transcriptions with AI.
-- **[Basic Memory](https://bestmcpservers.ai/servers/basic-memory)** · [GitHub](https://github.com/basicmachines-co/basic-memory) · ★ 4,931 — Local-first, Markdown-based knowledge graph shared by you and your AI.
-- **[Hugging Face MCP](https://bestmcpservers.ai/servers/hugging-face)** · `Official` · [GitHub](https://github.com/huggingface/hf-mcp-server) · ★ 330 — Connect your LLM to the Hugging Face Hub and Gradio apps.
+- **[CCXT MCP](https://bestmcpservers.ai/servers/ccxt)** · `Official` · [GitHub](https://github.com/ccxt/ccxt) · ★ 45,209 (parent repo) — Market data, balances and trading across 100+ crypto exchanges.
+- **[Financetoolkit MCP](https://github.com/JerBouma/FinanceToolkit)** · [GitHub](https://github.com/JerBouma/FinanceToolkit) · ★ 5,662 — Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds, econometrics.
+- **[Trading MCP](https://bestmcpservers.ai/servers/tradingmcp)** · [GitHub](https://github.com/atilaahmettaner/tradingmcp) · ★ 5,426 — MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools.
+- **[Opennews MCP](https://github.com/6551Team/opennews-mcp)** · [GitHub](https://github.com/6551Team/opennews-mcp) · ★ 2,454 — News Aggregation · AI Ratings · Trading Signals · Real-time Updates.
+- **[Stripe MCP](https://bestmcpservers.ai/servers/stripe)** · `Official` · [GitHub](https://github.com/stripe/agent-toolkit) · ★ 2,133 (parent repo) — Stripe's hosted MCP server for payments, customers and billing.
+- **[Contextplus MCP](https://github.com/forloopcodes/contextplus)** · [GitHub](https://github.com/forloopcodes/contextplus) · ★ 1,985 — Semantic Intelligence for Large-Scale Engineering. Context+ is an MCP server designed for developers who demand 99% accuracy. By combining RAG, Tree-sitter AST, Spectral.
+- **[Aktools MCP](https://bestmcpservers.ai/servers/aktools)** · [GitHub](https://github.com/akfamily/aktools) · ★ 1,612 — HTTP API and MCP server for AKShare: fetch financial data from any programming language or AI assistant (Claude, Cursor).
+- **[Alpaca MCP](https://github.com/alpacahq/alpaca-mcp-server)** · [GitHub](https://github.com/alpacahq/alpaca-mcp-server) · ★ 1,219 — Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools.
+- **[Finance MCP](https://github.com/guangxiangdebizi/FinanceMCP)** · [GitHub](https://github.com/guangxiangdebizi/FinanceMCP) · ★ 886 — 这是一个金融领域相关的mcp,本项目通过集成 Tushare API 和 Binance API 为语言模型（如Claude）提供全面的实时金融数据访问能力，支持股票、基金、债券、宏观经济指标、稳定币、虚拟货币等多维度金融数据分析。其中也包含了金融数据查询、财经新闻查询、国家统计局数据查询等.
+- **[Maverick MCP](https://github.com/wshobson/maverick-mcp)** · [GitHub](https://github.com/wshobson/maverick-mcp) · ★ 746 — Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs locally with no API key for core tools.
+- **[Borsa MCP](https://github.com/saidsurucu/borsa-mcp)** · [GitHub](https://github.com/saidsurucu/borsa-mcp) · ★ 741 — MCP Server for Turkish & American Stock Exchange and Fund Data.
+- **[Agent Trade Kit MCP](https://github.com/okx/agent-trade-kit)** · `Official` · [GitHub](https://github.com/okx/agent-trade-kit) · ★ 545 — OKX trading MCP server — connect AI agents to spot, swap, futures, options & grid bots via the Model Context Protocol.
+- **[Quickbooks Online MCP](https://github.com/intuit/quickbooks-online-mcp-server)** · `Official` · [GitHub](https://github.com/intuit/quickbooks-online-mcp-server) · ★ 481 — The QuickBooks MCP Server lets AI assistants access QuickBooks data via a standard interface. It uses the Model Context Protocol to expose QBO features as callable tools.
+- **[Mcp Massive MCP](https://github.com/massive-com/mcp_massive)** · `Official` · [GitHub](https://github.com/massive-com/mcp_massive) · ★ 405 — An MCP server for Massive.com Financial Market Data.
+- **[Razorpay MCP](https://github.com/razorpay/razorpay-mcp-server)** · `Official` · [GitHub](https://github.com/razorpay/razorpay-mcp-server) · ★ 234 — Razorpay's Official MCP Server.
+- **[Agent Toolkit MCP](https://github.com/paypal/agent-toolkit)** · `Official` · [GitHub](https://github.com/paypal/agent-toolkit) · ★ 206 — PayPal Agent.
+- **[Square MCP](https://github.com/square/square-mcp-server)** · `Official` · [GitHub](https://github.com/square/square-mcp-server) · ★ 113 — A Model Context Protocol (MCP) server for square.
+- **[Alchemy MCP](https://bestmcpservers.ai/servers/alchemy)** · `Official` · [GitHub](https://github.com/alchemyplatform/alchemy-mcp-server) · ★ 88 — Hosted MCP server for Alchemy's blockchain APIs and onchain data.
 
-## Files & Documents
+## Security
 
-Read, convert and manage files, PDFs and cloud storage. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/files).
+Scanning, secrets and threat intelligence.
 
-- **[Filesystem MCP](https://bestmcpservers.ai/servers/mcp-filesystem)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — Read, write and search files with directory access controls.
-- **[Excel MCP Server](https://bestmcpservers.ai/servers/excel-haris-musa)** · [GitHub](https://github.com/haris-musa/excel-mcp-server) · ★ 4,420 — Create, read and edit Excel files without Microsoft Excel.
-- **[Google Workspace MCP](https://bestmcpservers.ai/servers/google-workspace)** · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · ★ 3,657 — Natural language control of Calendar, Drive, Gmail, Docs, Sheets and more.
-- **[ExcelMcp](https://bestmcpservers.ai/servers/excel-sbroenne)** · [GitHub](https://github.com/sbroenne/mcp-server-excel) · ★ 990 — Automate real Microsoft Excel through its COM API.
-- **[Docling MCP](https://bestmcpservers.ai/servers/docling)** · [GitHub](https://github.com/docling-project/docling-mcp) · ★ 814 — Document conversion and processing with Docling.
+- **[IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp)** · [GitHub](https://github.com/mrexodia/ida-pro-mcp) · ★ 13,851 — AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
+- **[Mosint MCP](https://github.com/alpkeskin/mosint)** · [GitHub](https://github.com/alpkeskin/mosint) · ★ 6,129 — Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
+- **[Google Analytics MCP](https://github.com/googleanalytics/google-analytics-mcp)** · `Official` · [GitHub](https://github.com/googleanalytics/google-analytics-mcp) · ★ 4,042 — MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs.
+- **[Openosint MCP](https://bestmcpservers.ai/servers/openosint)** · [GitHub](https://github.com/OpenOSINT/OpenOSINT) · ★ 2,123 — Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to start.
+- **[Cve MCP](https://github.com/mukul975/cve-mcp-server)** · [GitHub](https://github.com/mukul975/cve-mcp-server) · ★ 1,830 — Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more.
+- **[Mcpvault MCP](https://github.com/bitbonsai/mcpvault)** · [GitHub](https://github.com/bitbonsai/mcpvault) · ★ 1,771 — A lightweight Model Context Protocol (MCP) server for safe Obsidian vault access.
+- **[Reverse Engineer Marketing MCP](https://github.com/dansugc/reverse-engineer-marketing)** · [GitHub](https://github.com/dansugc/reverse-engineer-marketing) · ★ 1,681 — Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses.
+- **[Reverify MCP](https://github.com/2akouwu/reverify)** · [GitHub](https://github.com/2akouwu/reverify) · ★ 1,372 — Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Grounded facts and context survive resets.
+- **[Mcp Scanner MCP](https://github.com/cisco-ai-defense/mcp-scanner)** · [GitHub](https://github.com/cisco-ai-defense/mcp-scanner) · ★ 1,163 — Scan MCP servers for potential threats & security findings.
+- **[World Intel MCP](https://github.com/marc-shade/world-intel-mcp)** · [GitHub](https://github.com/marc-shade/world-intel-mcp) · ★ 1,116 — 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early.
+- **[Comfyui MCP](https://github.com/artokun/comfyui-mcp)** · [GitHub](https://github.com/artokun/comfyui-mcp) · ★ 1,031 — Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in.
+- **[Golf MCP](https://github.com/golf-mcp/golf)** · [GitHub](https://github.com/golf-mcp/golf) · ★ 848 — Production-Ready MCP Server Framework • Build, deploy & scale secure AI agent infrastructure • Includes Auth, Observability, Debugger, Telemetry & Runtime • Run real-world MCPs.
+- **[Obsidian MCP](https://github.com/cyanheads/obsidian-mcp-server)** · [GitHub](https://github.com/cyanheads/obsidian-mcp-server) · ★ 733 — Read, write, search, and surgically edit Obsidian vault notes, tags, and frontmatter via MCP. STDIO or Streamable HTTP.
+- **[Auth0 MCP](https://bestmcpservers.ai/servers/auth0)** · `Official` · [GitHub](https://github.com/auth0/auth0-mcp-server) · ★ 126 — Manage Auth0 apps, Actions, logs and users from your AI client.
+- **[Okta MCP](https://github.com/okta/okta-mcp-server)** · `Official` · [GitHub](https://github.com/okta/okta-mcp-server) · ★ 86 — Okta Self-Hosted MCP Server.
+- **[HashiCorp Vault MCP](https://github.com/hashicorp/vault-mcp-server)** · `Official` · [GitHub](https://github.com/hashicorp/vault-mcp-server) · ★ 68 — Official HashiCorp Vault MCP server for managing secrets, mounts, and policies in Vault.
+
+## Communication & Messaging
+
+Slack, email, chat and messaging platforms.
+
+- **[Concord MCP](https://github.com/Get-Concord-AI/concord-mcp)** · [GitHub](https://github.com/Get-Concord-AI/concord-mcp) · ★ 2,377 — Live messaging for coding agents.
+- **[Slack MCP](https://github.com/korotovsky/slack-mcp-server)** · [GitHub](https://github.com/korotovsky/slack-mcp-server) · ★ 1,934 — The most powerful MCP Slack Server with no permission requirements, Apps support, GovSlack, DMs, Group DMs and smart history fetch logic.
+- **[Datagouv MCP](https://github.com/datagouv/datagouv-mcp)** · [GitHub](https://github.com/datagouv/datagouv-mcp) · ★ 1,651 — Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore, and analyze datasets from the French national Open Data platform, directly.
+- **[Opentwitter MCP](https://github.com/6551Team/opentwitter-mcp)** · [GitHub](https://github.com/6551Team/opentwitter-mcp) · ★ 1,448 — Twitter/X Data · User Profiles · Tweet Search · Follower Events · KOL Tracking.
+- **[Coding Tools MCP](https://github.com/xyTom/coding-tools-mcp)** · [GitHub](https://github.com/xyTom/coding-tools-mcp) · ★ 1,298 — Give any AI agent the ability to code: An MCP-native coding harness for ChatGPT, Claude, and custom agents.
+- **[Phone Harness MCP](https://github.com/phone-harness/mcp)** · [GitHub](https://github.com/phone-harness/mcp) · ★ 877 — Connect AI agents to real iPhones and Androids.
+- **[Supabase MCP](https://github.com/alexander-zuev/supabase-mcp-server)** · [GitHub](https://github.com/alexander-zuev/supabase-mcp-server) · ★ 837 — Query MCP enables end-to-end management of Supabase via chat interface: read & write query executions, management API support, automatic migration versioning, access to logs.
+- **[Line Bot MCP](https://github.com/line/line-bot-mcp-server)** · [GitHub](https://github.com/line/line-bot-mcp-server) · ★ 822 — MCP server that integrates the LINE Messaging API to connect an AI Agent to the LINE Official Account.
+- **[Google Docs MCP](https://github.com/a-bonus/google-docs-mcp)** · [GitHub](https://github.com/a-bonus/google-docs-mcp) · ★ 696 — The Ultimate Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. This MCP (primarily for use in Claude Desktop) gains full access to your google suite and lets.
+- **[Discord MCP](https://github.com/SaseQ/discord-mcp)** · [GitHub](https://github.com/SaseQ/discord-mcp) · ★ 664 — A MCP server for the Discord integration. Enable your AI assistants to seamlessly interact with Discord. Enhance your Discord experience with powerful automation capabilities.
+- **[Resend MCP](https://bestmcpservers.ai/servers/resend)** · `Official` · [GitHub](https://github.com/resend/resend-mcp) · ★ 592 — Send and receive email and manage contacts through Resend.
+- **[PostEverywhere MCP](https://bestmcpservers.ai/servers/posteverywhere)** · `Official` · [GitHub](https://github.com/posteverywhere/mcp) · ★ 10 — Official PostEverywhere MCP server to create, schedule, cross-post, and track analytics across 13+ social media platforms.
 
 ## Monitoring & Observability
 
@@ -150,43 +327,37 @@ Errors, logs, metrics, traces and product analytics. [See this category on bestm
 - **[PostHog MCP](https://bestmcpservers.ai/servers/posthog)** · `Official` · [GitHub](https://github.com/PostHog/posthog) · ★ 41,545 (parent repo) — Analytics, feature flags, experiments and error tracking from your agent.
 - **[Kubeshark MCP](https://bestmcpservers.ai/servers/kubeshark)** · `Official` · [GitHub](https://github.com/kubeshark/kubeshark) · ★ 12,178 (parent repo) — Cluster-wide network observability for SREs and AI agents.
 - **[Grafana MCP](https://bestmcpservers.ai/servers/grafana)** · `Official` · [GitHub](https://github.com/grafana/mcp-grafana) · ★ 3,770 — Query dashboards, datasources and alerts in your Grafana instance.
+- **[Mcp Gsc MCP](https://github.com/AminForou/mcp-gsc)** · [GitHub](https://github.com/AminForou/mcp-gsc) · ★ 2,476 — Google Search Console Insights with Claude AI for SEOs.
 - **[Sentry MCP](https://bestmcpservers.ai/servers/sentry)** · `Official` · [GitHub](https://github.com/getsentry/toolkit) · ★ 991 — Bring Sentry issues and error context into your coding agent.
+- **[Youtube MCP](https://github.com/ZubeidHendricks/youtube-mcp-server)** · [GitHub](https://github.com/ZubeidHendricks/youtube-mcp-server) · ★ 634 — MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics.
 - **[Prometheus MCP](https://bestmcpservers.ai/servers/prometheus)** · [GitHub](https://github.com/pab1it0/prometheus-mcp-server) · ★ 529 — Query Prometheus metrics with PromQL from your assistant.
+- **[Microsoft Clarity MCP](https://github.com/microsoft/clarity-mcp-server)** · `Official` · [GitHub](https://github.com/microsoft/clarity-mcp-server) · ★ 161 — Official Microsoft Clarity MCP server for querying website analytics, session recordings, and traffic insights.
+- **[Pydantic Logfire MCP](https://github.com/pydantic/logfire-mcp)** · `Official` · [GitHub](https://github.com/pydantic/logfire-mcp) · ★ 161 — Official Pydantic Logfire MCP server for querying OpenTelemetry traces, exceptions, and application metrics.
+- **[Mcp K6 MCP](https://github.com/grafana/mcp-k6)** · `Official` · [GitHub](https://github.com/grafana/mcp-k6) · ★ 63 — k6 MCP server.
+- **[Skywalking MCP](https://github.com/apache/skywalking-mcp)** · `Official` · [GitHub](https://github.com/apache/skywalking-mcp) · ★ 43 — Apache SkyWalking MCP Server.
+- **[Growthbook MCP](https://github.com/growthbook/growthbook-mcp)** · `Official` · [GitHub](https://github.com/growthbook/growthbook-mcp) · ★ 26 — Official GrowthBook MCP server for creating flags, getting experiments, and more.
 
-## Design, Image & Media
+## Files & Documents
 
-Design tools, image, audio and video.
+Read, convert and manage files, PDFs and cloud storage. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/files).
 
-- **[tldraw MCP](https://bestmcpservers.ai/servers/tldraw)** · `Official` · [GitHub](https://github.com/tldraw/tldraw) · ★ 51,841 (parent repo) — An interactive tldraw canvas for agents, via the MCP app spec.
-- **[AntV Chart MCP](https://bestmcpservers.ai/servers/antv-chart)** · [GitHub](https://github.com/antvis/mcp-server-chart) · ★ 4,442 — Generate charts and diagrams with AntV through MCP tools.
-- **[Figma MCP](https://bestmcpservers.ai/servers/figma)** · `Official` · [GitHub](https://github.com/figma/mcp-server-guide) · ★ 2,629 — Give coding agents design context from your Figma files.
-- **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** · `Official` · [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) · ★ 676 (parent repo) — Create motion-graphics scenes and edit local video footage from a coding agent over stdio MCP.
-
-## Finance & Payments
-
-Payments, accounting and market data.
-
-- **[CCXT MCP](https://bestmcpservers.ai/servers/ccxt)** · `Official` · [GitHub](https://github.com/ccxt/ccxt) · ★ 45,209 (parent repo) — Market data, balances and trading across 100+ crypto exchanges.
-- **[Stripe MCP](https://bestmcpservers.ai/servers/stripe)** · `Official` · [GitHub](https://github.com/stripe/agent-toolkit) · ★ 2,133 (parent repo) — Stripe's hosted MCP server for payments, customers and billing.
-- **[Alchemy MCP](https://bestmcpservers.ai/servers/alchemy)** · `Official` · [GitHub](https://github.com/alchemyplatform/alchemy-mcp-server) · ★ 88 — Hosted MCP server for Alchemy's blockchain APIs and onchain data.
-
-## Communication & Messaging
-
-Slack, email, chat and messaging platforms.
-
-- **[Resend MCP](https://bestmcpservers.ai/servers/resend)** · `Official` · [GitHub](https://github.com/resend/resend-mcp) · ★ 592 — Send and receive email and manage contacts through Resend.
+- **[Filesystem MCP](https://bestmcpservers.ai/servers/mcp-filesystem)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — Read, write and search files with directory access controls.
+- **[Excel MCP Server](https://bestmcpservers.ai/servers/excel-haris-musa)** · [GitHub](https://github.com/haris-musa/excel-mcp-server) · ★ 4,420 — Create, read and edit Excel files without Microsoft Excel.
+- **[Mcpfs MCP](https://github.com/openai/mcpfs)** · `Official` · [GitHub](https://github.com/openai/mcpfs) · ★ 4,202 — MCP Filesystem Tools.
+- **[Google Workspace MCP](https://bestmcpservers.ai/servers/google-workspace)** · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · ★ 3,657 — Natural language control of Calendar, Drive, Gmail, Docs, Sheets and more.
+- **[Markdownify MCP](https://github.com/zcaceres/markdownify-mcp)** · [GitHub](https://github.com/zcaceres/markdownify-mcp) · ★ 3,014 — A Model Context Protocol server for converting almost anything to Markdown.
+- **[ExcelMcp](https://bestmcpservers.ai/servers/excel-sbroenne)** · [GitHub](https://github.com/sbroenne/mcp-server-excel) · ★ 990 — Automate real Microsoft Excel through its COM API.
+- **[Docling MCP](https://bestmcpservers.ai/servers/docling)** · [GitHub](https://github.com/docling-project/docling-mcp) · ★ 814 — Document conversion and processing with Docling.
+- **[Mcp Pandoc MCP](https://github.com/vivekVells/mcp-pandoc)** · [GitHub](https://github.com/vivekVells/mcp-pandoc) · ★ 587 — MCP server for document format conversion using pandoc.
+- **[Uns MCP](https://github.com/Unstructured-IO/UNS-MCP)** · `Official` · [GitHub](https://github.com/Unstructured-IO/UNS-MCP) · ★ 43 — Model Context Protocol (MCP) server for Uns MCP.
 
 ## Maps, Travel & Weather
 
 Geocoding, directions, places and weather.
 
+- **[Drift MCP](https://github.com/dadbodgeoff/drift)** · [GitHub](https://github.com/dadbodgeoff/drift) · ★ 797 — Codebase intelligence for AI. Detects patterns & conventions + remembers decisions across sessions. MCP server for any IDE. Offline CLI.
+- **[Airbnb MCP](https://github.com/openbnb-org/mcp-server-airbnb)** · [GitHub](https://github.com/openbnb-org/mcp-server-airbnb) · ★ 582 — MCP server for searching Airbnb listings. Runs locally; hosted version at openbnb.ai.
 - **[Mapbox MCP](https://bestmcpservers.ai/servers/mapbox)** · `Official` · [GitHub](https://github.com/mapbox/mcp-server) · ★ 378 — Geocoding, POI search, routing and isochrones for agents.
-
-## Security
-
-Scanning, secrets and threat intelligence.
-
-- **[Auth0 MCP](https://bestmcpservers.ai/servers/auth0)** · `Official` · [GitHub](https://github.com/auth0/auth0-mcp-server) · ★ 126 — Manage Auth0 apps, Actions, logs and users from your AI client.
 
 ## How to submit
 
