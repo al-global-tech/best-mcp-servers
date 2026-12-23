@@ -8007,6 +8007,33 @@
         "letta_mcp_ops"
       ],
       "install": "npm install -g letta-mcp-server"
+    },
+    {
+      "slug": "maestro-b2b-ad-library",
+      "name": "Maestro B2B Ad Library",
+      "profile": "https://bestmcpservers.ai/servers/maestro-b2b-ad-library",
+      "repo": null,
+      "docs": "https://maestrogtm.com/b2b-ad-library/connect/",
+      "stars": null,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "search",
+      "description": "Official Maestro MCP server to search B2B ads across LinkedIn, Meta, Google and TikTok by phrase or advertiser, compare brands, and check where each ad sends the reader.",
+      "tools": [
+        "search_ads",
+        "get_ad",
+        "find_inspiration",
+        "research_brand",
+        "compare_brands",
+        "view_creative",
+        "whats_new",
+        "aggregate_ads",
+        "list_landing_pages"
+      ],
+      "website": "https://maestrogtm.com/b2b-ad-library/",
+      "endpoint": "https://library.maestrogtm.com/mcp",
+      "tier": "verified",
+      "badge_url": "https://timkeeeeeen.github.io/maestro-ad-library-skill/mcp.html"
     }
   ]
 }
