@@ -1,8 +1,6 @@
 name: Validate submission
 
 on:
-  issues:
-    types: [opened, labeled, reopened]
   pull_request:
     types: [opened, synchronize, reopened]
   workflow_dispatch:
@@ -13,28 +11,27 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: validate-${{ github.event_name }}-${{ github.event.issue.number || github.event.pull_request.number || github.run_id }}
+  group: validate-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
   cancel-in-progress: false
 
 jobs:
   validate:
-    if: >-
-      github.event_name == 'pull_request' ||
-      github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'issues' && (github.event.action != 'labeled' || github.event.label.name == 'submission'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check submission
-        if: github.event_name != 'workflow_dispatch'
+      - name: Validate catalog and pull request
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/validate_submission.py
-      - name: Verify README is in sync
-        if: github.event_name == 'workflow_dispatch'
-        run: python3 scripts/generate_readme.py --check
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 scripts/validate_listing.py --local
+            python3 scripts/generate_readme.py --check
+          else
+            python3 scripts/validate_listing.py --base-ref "${{ github.event.pull_request.base.sha }}"
+          fi
