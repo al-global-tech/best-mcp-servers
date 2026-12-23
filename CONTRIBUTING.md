@@ -9,30 +9,76 @@ Thanks for helping keep [bestmcpservers.ai](https://bestmcpservers.ai) and this 
 | Suggest a new server | [Open a submission issue](https://github.com/Partridge12/best-mcp-servers/issues/new?template=submit-server.yml) |
 | Add a server yourself | Open a pull request that adds it to [`data/servers.json`](data/servers.json) |
 | Fix or report a listing | [Open an update issue](https://github.com/Partridge12/best-mcp-servers/issues/new?template=update-listing.yml) |
+| Request Featured placement | See [bestmcpservers.ai/submit#featured](https://bestmcpservers.ai/submit#featured) |
 
-## Inclusion criteria
+## Quality bar
 
-A server is listed only if it meets **all** of these:
+Every listed server must be a **real, working MCP server**. Submissions that fail this bar are rejected.
 
-1. It has a public GitHub repo, or is an official vendor-hosted remote documented on the vendor's own domain.
-2. It is not archived and has a commit or release in the last 6 months.
-3. It is installable via npm, PyPI or OCI (Docker), or has a working remote URL.
-4. Its README documents its tools and setup.
-5. It is not a fork, duplicate, test, demo or template.
-6. It is an official vendor server, or a community server with 100 or more GitHub stars.
+1. It has a live remote MCP endpoint, or an installable package (`npx`, `uvx`, or Docker).
+2. It has live documentation or a vendor website.
+3. It lists **3 or more real MCP tool names**.
+4. It has a public GitHub repo, or is an official vendor-hosted remote documented on the vendor's own domain.
+5. It is not archived and has a commit or release in the last 6 months.
+6. It is not a fork, duplicate, test, demo, template, or non-MCP product page.
+7. Dead links, broken endpoints, and placeholder docs are rejected.
 
-**Submissions are reviewed by a maintainer, and listing is not guaranteed.** Meeting the criteria makes a server eligible; maintainers also check that descriptions are accurate and based on the server's README or docs.
+**Submissions are reviewed by a maintainer, and listing is not guaranteed.** Meeting the quality bar makes a server eligible. Maintainers also confirm that descriptions and tool names match the server's README or docs.
+
+### Early-stage and low-star path
+
+A working MCP server with fewer than 50 GitHub stars, or a brand-new hosted SaaS MCP, can still qualify for review when:
+
+- the server meets the quality bar above, and
+- the vendor places the **Listed on BestMCPServers.ai** badge on the website footer or MCP docs page, and
+- the submission includes `badge_url` pointing at that page.
+
+Established official vendor servers can qualify without the 50-star threshold.
+
+## Listing tiers
+
+| Tier | Cost | Review | What you get |
+| --- | --- | --- | --- |
+| **Standard** | Free | 5–7 days | Listed in this GitHub repo and at `https://bestmcpservers.ai/servers/<slug>`. Website link uses `rel="nofollow"`. Needs 50+ GitHub stars or established official vendor status. |
+| **Verified** | Free with badge | Same day | Same-day review, Verified highlight on bestmcpservers.ai, and a **dofollow** website link. Also the path for working early-stage servers under 50 stars. |
+| **Featured** | Paid | Same day | Same-day review and pinned Featured placement at the top of the category and homepage on bestmcpservers.ai. Badge not required. Details: [bestmcpservers.ai/submit#featured](https://bestmcpservers.ai/submit#featured). |
+
+To request Verified, add the badge to your website footer, MCP docs, or GitHub README and include `badge_url` in the submission.
+
+## Badge snippets
+
+Use these after the server is accepted, or before review if you are requesting Verified or the early-stage path.
+
+Markdown for a GitHub README:
+
+```markdown
+[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+```
+
+HTML for a website footer or docs page:
+
+```html
+<a href="https://bestmcpservers.ai">
+  <img src="https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb" alt="Listed on BestMCPServers.ai" />
+</a>
+```
+
+To link straight to the listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`. Keep the link dofollow if you want Verified.
 
 ## Automated checks
 
-When a submission issue is opened, or a pull request changes `data/servers.json`, a GitHub Action looks up the GitHub repo and checks that it:
+When a pull request changes this repo, GitHub Actions run [`scripts/validate_listing.py`](scripts/validate_listing.py). The check:
 
-- exists and is public,
-- is not archived,
-- is not a fork,
-- has been pushed to within the last 6 months,
+- validates [`data/servers.json`](data/servers.json) against [`data/servers.schema.json`](data/servers.schema.json),
+- confirms slugs and profile URLs are unique,
+- requires website/docs, endpoint or install, and 3+ tools on newly added entries,
+- checks that repo, docs, website, and remote endpoint URLs respond (401/403/405 are accepted for authenticated MCP endpoints),
+- looks up GitHub stars and last push date when a repo is provided,
+- fetches `badge_url` and confirms it links to bestmcpservers.ai,
+- scans the repository and pull request diff for banned words,
+- writes a Step Summary so a maintainer can review and merge quickly.
 
-and reports its star count. It then labels the submission `meets-criteria` or `needs-review`. The check cannot judge README quality, installability or duplicates, so a maintainer still reviews every submission.
+A weekly workflow re-checks listed URLs and Verified badges.
 
 ## Adding a server by pull request
 
@@ -45,14 +91,22 @@ and reports its star count. It then labels the submission `meets-criteria` or `n
      "name": "Example MCP",
      "profile": "https://bestmcpservers.ai/servers/example-mcp",
      "repo": "https://github.com/owner/example-mcp",
-     "docs": null,
+     "docs": "https://example.com/docs/mcp",
+     "website": "https://example.com",
      "stars": 1234,
      "stars_are_parent_repo": false,
      "official": false,
      "category": "dev-tools",
-     "description": "One factual line, taken from the server's README or docs."
+     "description": "One factual line, taken from the server's README or docs.",
+     "tier": "standard",
+     "endpoint": "https://mcp.example.com/mcp",
+     "install": "npx -y example-mcp",
+     "tools": ["search_docs", "get_page", "list_projects"],
+     "badge_url": null
    }
    ```
+
+   Required core fields for every entry:
 
    - `slug`: lowercase letters, numbers and hyphens. If the server is already on bestmcpservers.ai, use its profile slug.
    - `repo`: the GitHub repo URL, or `null` only for an official vendor-hosted remote (then set `docs` to the vendor's documentation URL).
@@ -60,34 +114,42 @@ and reports its star count. It then labels the submission `meets-criteria` or `n
    - `stars_are_parent_repo`: `true` if the repo is a larger product or monorepo and the star count belongs to the parent project.
    - `official`: `true` if the server is published by the vendor of the product it connects to.
    - `category`: one of the `slug` values in the `categories` array.
-   - `description`: one line. Describe only what the README or docs say; do not invent capabilities or add marketing claims.
+   - `description`: one line. Describe only what the README or docs say.
+
+   Required for **new** submissions:
+
+   - `website` or `docs`: live vendor homepage or MCP documentation.
+   - `endpoint` or `install`: remote MCP URL, or an `npx` / `uvx` / Docker install command.
+   - `tools`: array of at least 3 real MCP tool names.
+
+   Optional structured fields (existing listings stay valid without them):
+
+   - `tier`: `"standard"` (default), `"verified"`, or `"featured"`.
+   - `website`: vendor homepage or docs URL.
+   - `badge_url`: page where the vendor placed the Listed on BestMCPServers.ai badge. Required for `tier: "verified"`.
+   - `endpoint`: remote MCP URL.
+   - `install`: install command.
+   - `tools`: real MCP tool names.
 
 3. Rebuild the README. Never edit `README.md` by hand.
 
    ```bash
    python3 scripts/generate_readme.py
+   python3 scripts/validate_listing.py --local
    ```
 
 4. Commit `data/servers.json` and `README.md`, then open a pull request and fill in the checklist.
 
-## Optional badge
-
-After your server is listed, you can add this badge to your server's README. It links to [bestmcpservers.ai](https://bestmcpservers.ai); swap in `https://bestmcpservers.ai/servers/<your-slug>` to link to your own listing. It is optional and has no effect on review.
-
-[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
-
-```markdown
-[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
-```
-
 ## Review process
 
 - New submissions are labelled `submission`.
-- The automated check adds `meets-criteria` or `needs-review`.
-- A maintainer reviews the server against the criteria above, then labels it `listed` or `rejected` and explains the decision.
+- Pull request checks write a validation summary for maintainers.
+- A maintainer reviews the server against the quality bar, then labels it `listed` or `rejected` and explains the decision.
 - Listed servers appear in this repo and may be added to [bestmcpservers.ai](https://bestmcpservers.ai).
+- After merge, a workflow comments on the pull request with the live listing URL and badge snippets for upgrading from Standard to Verified.
 
 ## Listing rules
 
-- No paid placement in this list. Any paid placement on bestmcpservers.ai is marked as sponsored.
-- Keep descriptions factual and neutral.
+- Standard and Verified listings are free. Featured placement on bestmcpservers.ai is paid and marked as Featured.
+- Keep descriptions factual and match the server's own docs.
+- Keep Verified badges online. The weekly health check confirms that `badge_url` still links to bestmcpservers.ai.

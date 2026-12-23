@@ -1,8 +1,12 @@
 name: Update or report a listing
-description: Suggest a correction to a listed server, or report one that is broken, archived or outdated.
+description: Suggest a correction to a listed server, request Verified after adding the badge, or report a broken listing.
 title: "[Update]: "
 labels: ["update"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to correct a listing, report a dead link or broken MCP endpoint, or request an upgrade from Standard to Verified after you add the Listed on BestMCPServers.ai badge.
   - type: input
     id: server
     attributes:
@@ -22,13 +26,22 @@ body:
       label: What kind of update is this?
       options:
         - Wrong or outdated description
-        - Wrong links (repo, docs, website)
+        - Wrong links (repo, docs, website, endpoint)
         - Wrong category
         - Server is archived, unmaintained or no longer available
         - Server was renamed or moved
+        - Request Verified after adding the BestMCPServers.ai badge
         - Other
     validations:
       required: true
+  - type: input
+    id: badge_url
+    attributes:
+      label: Badge URL (for Verified requests)
+      description: Page that hosts the Listed on BestMCPServers.ai badge.
+      placeholder: https://example.com or https://github.com/owner/repo
+    validations:
+      required: false
   - type: textarea
     id: details
     attributes:

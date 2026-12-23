@@ -5,28 +5,29 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **96 servers** (77 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **86 servers** (67 official vendor servers and 19 community servers). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
 ## Contents
 
 - [Developer Tools](#developer-tools) (19)
-- [Productivity & Project Management](#productivity--project-management) (13)
-- [Search & Research](#search--research) (13)
 - [Databases](#databases) (10)
+- [Productivity & Project Management](#productivity--project-management) (10)
+- [Search & Research](#search--research) (10)
 - [Browser Automation](#browser-automation) (6)
 - [Cloud & DevOps](#cloud--devops) (6)
-- [Design, Image & Media](#design-image--media) (6)
 - [AI & Agents](#ai--agents) (5)
 - [Files & Documents](#files--documents) (5)
 - [Monitoring & Observability](#monitoring--observability) (5)
-- [Finance & Payments](#finance--payments) (4)
-- [Communication & Messaging](#communication--messaging) (2)
+- [Design, Image & Media](#design-image--media) (4)
+- [Finance & Payments](#finance--payments) (3)
+- [Communication & Messaging](#communication--messaging) (1)
 - [Maps, Travel & Weather](#maps-travel--weather) (1)
 - [Security](#security) (1)
 - [How to submit](#how-to-submit)
-- [Badge for your README](#badge-for-your-readme)
+- [Listing tiers](#listing-tiers)
+- [Badge for your site or README](#badge-for-your-site-or-readme)
 - [Inclusion criteria](#inclusion-criteria)
 - [Data and contributing](#data-and-contributing)
 - [License](#license)
@@ -55,6 +56,21 @@ Code, docs and repo tooling for coding agents. [See this category on bestmcpserv
 - **[API.market MCP Gateway](https://api.market/mcp)** · `Official` · [Vendor docs](https://api.market/mcp) — Hosted remote MCP server giving AI agents access to the API.market catalog of 3,110+ APIs and 15,100+ tools across 44 categories.
 - **[GitLab MCP](https://bestmcpservers.ai/servers/gitlab)** · `Official` · [Vendor docs](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/) — GitLab's built-in MCP server for projects, issues and merge requests.
 
+## Databases
+
+Query and manage Postgres, MySQL, MongoDB, vector stores and more. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/databases).
+
+- **[MCP Toolbox for Databases](https://bestmcpservers.ai/servers/mcp-toolbox)** · `Official` · [GitHub](https://github.com/googleapis/mcp-toolbox) · ★ 17,224 — Open-source MCP server connecting agents to enterprise databases.
+- **[DBHub](https://bestmcpservers.ai/servers/dbhub)** · [GitHub](https://github.com/bytebase/dbhub) · ★ 4,131 — A minimal, token-efficient MCP gateway for SQL databases.
+- **[Supabase MCP](https://bestmcpservers.ai/servers/supabase)** · `Official` · [GitHub](https://github.com/supabase/mcp) · ★ 3,056 — Manage Supabase projects, tables and config from your AI assistant.
+- **[pg-aiguide](https://bestmcpservers.ai/servers/pg-aiguide)** · `Official` · [GitHub](https://github.com/timescale/pg-aiguide) · ★ 1,894 — AI-optimized PostgreSQL expertise for coding assistants.
+- **[MongoDB MCP](https://bestmcpservers.ai/servers/mongodb)** · `Official` · [GitHub](https://github.com/mongodb-js/mongodb-mcp-server) · ★ 1,171 — Interact with MongoDB databases and MongoDB Atlas.
+- **[ClickHouse MCP](https://bestmcpservers.ai/servers/clickhouse)** · `Official` · [GitHub](https://github.com/ClickHouse/mcp-clickhouse) · ★ 929 — Run queries and explore schemas in ClickHouse.
+- **[Neon MCP](https://bestmcpservers.ai/servers/neon)** · `Official` · [GitHub](https://github.com/neondatabase/mcp-server-neon) · ★ 672 — Manage Neon Postgres projects, branches and migrations in natural language.
+- **[Redis MCP](https://bestmcpservers.ai/servers/redis)** · `Official` · [GitHub](https://github.com/redis/mcp-redis) · ★ 648 — A natural language interface for managing and searching data in Redis.
+- **[DuckDB / MotherDuck MCP](https://bestmcpservers.ai/servers/motherduck)** · `Official` · [GitHub](https://github.com/motherduckdb/mcp-server-motherduck) · ★ 547 — SQL analytics on DuckDB, S3-hosted databases and MotherDuck.
+- **[Neo4j MCP](https://bestmcpservers.ai/servers/neo4j)** · `Official` · [GitHub](https://github.com/neo4j/mcp) · ★ 310 — Explore your graph schema and run Cypher through your assistant.
+
 ## Productivity & Project Management
 
 Notes, tasks, calendars and project tools. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/productivity).
@@ -68,10 +84,7 @@ Notes, tasks, calendars and project tools. [See this category on bestmcpservers.
 - **[Airtable MCP](https://bestmcpservers.ai/servers/airtable)** · [GitHub](https://github.com/domdomegg/airtable-mcp-server) · ★ 456 — Read and write access to Airtable bases.
 - **[Trello MCP](https://bestmcpservers.ai/servers/trello)** · [GitHub](https://github.com/delorenj/mcp-server-trello) · ★ 448 — Full access to Trello boards, cards, lists and checklists.
 - **[monday.com MCP](https://bestmcpservers.ai/servers/monday)** · `Official` · [GitHub](https://github.com/mondaycom/mcp) · ★ 440 — monday.com's framework for connecting agents to your work OS.
-- **[Lead Scorer MCP](https://github.com/nymphar-ai/lead-scorer-plugin)** · `Official` · [GitHub](https://github.com/nymphar-ai/lead-scorer-plugin) · ★ 0 — Hosted B2B acquisition connector to monitor market conversations, schedule LinkedIn content, score prospects and track opportunities.
 - **[Linear MCP](https://bestmcpservers.ai/servers/linear)** · `Official` · [Vendor docs](https://linear.app/docs/mcp) — Linear's hosted MCP server for finding, creating and updating issues.
-- **[Open Shop MCP Server](https://buyopenshop.com/for-agents)** · `Official` · [Vendor docs](https://buyopenshop.com/for-agents) — Remote MCP server for Open Shop replacement parts: find matching parts, check fit, quote orders, create checkout links and check order status.
-- **[Peeve](https://docs.peeve.ai/mcp/overview)** · `Official` · [Vendor docs](https://docs.peeve.ai/mcp/overview) — Remote MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom.
 
 ## Search & Research
 
@@ -87,24 +100,6 @@ Web search, news and research APIs for agents. [See this category on bestmcpserv
 - **[YouTube Transcript MCP](https://bestmcpservers.ai/servers/youtube-transcript)** · [GitHub](https://github.com/jkawamoto/mcp-youtube-transcript) · ★ 508 — Fetch YouTube transcripts and metadata for LLM workflows.
 - **[SerpApi MCP](https://bestmcpservers.ai/servers/serpapi)** · `Official` · [GitHub](https://github.com/serpapi/serpapi-mcp) · ★ 196 — Search engine results and data extraction via SerpApi.
 - **[Oxylabs MCP](https://bestmcpservers.ai/servers/oxylabs)** · `Official` · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · ★ 106 — Clean, structured data from any website through Oxylabs.
-- **[Leadsets MCP](https://github.com/leadsets/leadsets-mcp)** · `Official` · [GitHub](https://github.com/leadsets/leadsets-mcp) · ★ 0 — Remote MCP server for B2B people and company search, enrichment, work email verification and company website scraping.
-- **[B2B Influencers](https://b2binfluencer.marketing/for-agents/)** · `Official` · [Vendor docs](https://b2binfluencer.marketing/for-agents/) — Search B2B creators, newsletters and podcasts by topic and review sponsor mentions and published sponsorship rates.
-- **[MyPropEdge](https://edge.mypropguard.io/ai)** · `Official` · [Vendor docs](https://edge.mypropguard.io/ai) — Read-only prop-firm rules research tools for comparing tracked firms, checking rule profiles and validating trading strategies.
-
-## Databases
-
-Query and manage Postgres, MySQL, MongoDB, vector stores and more. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/databases).
-
-- **[MCP Toolbox for Databases](https://bestmcpservers.ai/servers/mcp-toolbox)** · `Official` · [GitHub](https://github.com/googleapis/mcp-toolbox) · ★ 17,224 — Open-source MCP server connecting agents to enterprise databases.
-- **[DBHub](https://bestmcpservers.ai/servers/dbhub)** · [GitHub](https://github.com/bytebase/dbhub) · ★ 4,131 — A minimal, token-efficient MCP gateway for SQL databases.
-- **[Supabase MCP](https://bestmcpservers.ai/servers/supabase)** · `Official` · [GitHub](https://github.com/supabase/mcp) · ★ 3,056 — Manage Supabase projects, tables and config from your AI assistant.
-- **[pg-aiguide](https://bestmcpservers.ai/servers/pg-aiguide)** · `Official` · [GitHub](https://github.com/timescale/pg-aiguide) · ★ 1,894 — AI-optimized PostgreSQL expertise for coding assistants.
-- **[MongoDB MCP](https://bestmcpservers.ai/servers/mongodb)** · `Official` · [GitHub](https://github.com/mongodb-js/mongodb-mcp-server) · ★ 1,171 — Interact with MongoDB databases and MongoDB Atlas.
-- **[ClickHouse MCP](https://bestmcpservers.ai/servers/clickhouse)** · `Official` · [GitHub](https://github.com/ClickHouse/mcp-clickhouse) · ★ 929 — Run queries and explore schemas in ClickHouse.
-- **[Neon MCP](https://bestmcpservers.ai/servers/neon)** · `Official` · [GitHub](https://github.com/neondatabase/mcp-server-neon) · ★ 672 — Manage Neon Postgres projects, branches and migrations in natural language.
-- **[Redis MCP](https://bestmcpservers.ai/servers/redis)** · `Official` · [GitHub](https://github.com/redis/mcp-redis) · ★ 648 — A natural language interface for managing and searching data in Redis.
-- **[DuckDB / MotherDuck MCP](https://bestmcpservers.ai/servers/motherduck)** · `Official` · [GitHub](https://github.com/motherduckdb/mcp-server-motherduck) · ★ 547 — SQL analytics on DuckDB, S3-hosted databases and MotherDuck.
-- **[Neo4j MCP](https://bestmcpservers.ai/servers/neo4j)** · `Official` · [GitHub](https://github.com/neo4j/mcp) · ★ 310 — Explore your graph schema and run Cypher through your assistant.
 
 ## Browser Automation
 
@@ -127,17 +122,6 @@ Kubernetes, Terraform, cloud providers and deployment. [See this category on bes
 - **[Kubernetes MCP Server](https://bestmcpservers.ai/servers/kubernetes-mcp-server)** · [GitHub](https://github.com/containers/kubernetes-mcp-server) · ★ 2,320 — A flexible Kubernetes and OpenShift MCP server.
 - **[Terraform MCP](https://bestmcpservers.ai/servers/terraform)** · `Official` · [GitHub](https://github.com/hashicorp/terraform-mcp-server) · ★ 1,565 — Terraform Registry and HCP Terraform integration for IaC workflows.
 - **[DigitalOcean MCP](https://bestmcpservers.ai/servers/digitalocean)** · `Official` · [GitHub](https://github.com/digitalocean-labs/mcp-digitalocean) · ★ 143 — Manage DigitalOcean resources through the API in natural language.
-
-## Design, Image & Media
-
-Design tools, image, audio and video.
-
-- **[tldraw MCP](https://bestmcpservers.ai/servers/tldraw)** · `Official` · [GitHub](https://github.com/tldraw/tldraw) · ★ 51,841 (parent repo) — An interactive tldraw canvas for agents, via the MCP app spec.
-- **[AntV Chart MCP](https://bestmcpservers.ai/servers/antv-chart)** · [GitHub](https://github.com/antvis/mcp-server-chart) · ★ 4,442 — Generate charts and diagrams with AntV through MCP tools.
-- **[Figma MCP](https://bestmcpservers.ai/servers/figma)** · `Official` · [GitHub](https://github.com/figma/mcp-server-guide) · ★ 2,629 — Give coding agents design context from your Figma files.
-- **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** · `Official` · [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) · ★ 676 (parent repo) — Create motion-graphics scenes and edit local video footage from a coding agent over stdio MCP.
-- **[MartLLM MCP](https://github.com/AL-Global-Org/martllm)** · `Official` · [GitHub](https://github.com/AL-Global-Org/martllm) · ★ 1 — Price an image, video, music or speech call on a market of sellers, then run it under a spend ceiling.
-- **[Kite MCP](https://github.com/kitedotnew/kite-agent-plugins)** · `Official` · [GitHub](https://github.com/kitedotnew/kite-agent-plugins) · ★ 0 — Hosted MCP server that lets Claude, ChatGPT, Cursor or Codex draw editable layers on the Kite design canvas.
 
 ## AI & Agents
 
@@ -169,6 +153,15 @@ Errors, logs, metrics, traces and product analytics. [See this category on bestm
 - **[Sentry MCP](https://bestmcpservers.ai/servers/sentry)** · `Official` · [GitHub](https://github.com/getsentry/toolkit) · ★ 991 — Bring Sentry issues and error context into your coding agent.
 - **[Prometheus MCP](https://bestmcpservers.ai/servers/prometheus)** · [GitHub](https://github.com/pab1it0/prometheus-mcp-server) · ★ 529 — Query Prometheus metrics with PromQL from your assistant.
 
+## Design, Image & Media
+
+Design tools, image, audio and video.
+
+- **[tldraw MCP](https://bestmcpservers.ai/servers/tldraw)** · `Official` · [GitHub](https://github.com/tldraw/tldraw) · ★ 51,841 (parent repo) — An interactive tldraw canvas for agents, via the MCP app spec.
+- **[AntV Chart MCP](https://bestmcpservers.ai/servers/antv-chart)** · [GitHub](https://github.com/antvis/mcp-server-chart) · ★ 4,442 — Generate charts and diagrams with AntV through MCP tools.
+- **[Figma MCP](https://bestmcpservers.ai/servers/figma)** · `Official` · [GitHub](https://github.com/figma/mcp-server-guide) · ★ 2,629 — Give coding agents design context from your Figma files.
+- **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** · `Official` · [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) · ★ 676 (parent repo) — Create motion-graphics scenes and edit local video footage from a coding agent over stdio MCP.
+
 ## Finance & Payments
 
 Payments, accounting and market data.
@@ -176,14 +169,12 @@ Payments, accounting and market data.
 - **[CCXT MCP](https://bestmcpservers.ai/servers/ccxt)** · `Official` · [GitHub](https://github.com/ccxt/ccxt) · ★ 45,209 (parent repo) — Market data, balances and trading across 100+ crypto exchanges.
 - **[Stripe MCP](https://bestmcpservers.ai/servers/stripe)** · `Official` · [GitHub](https://github.com/stripe/agent-toolkit) · ★ 2,133 (parent repo) — Stripe's hosted MCP server for payments, customers and billing.
 - **[Alchemy MCP](https://bestmcpservers.ai/servers/alchemy)** · `Official` · [GitHub](https://github.com/alchemyplatform/alchemy-mcp-server) · ★ 88 — Hosted MCP server for Alchemy's blockchain APIs and onchain data.
-- **[Bitpont](https://github.com/bitpont/mcp-server)** · `Official` · [GitHub](https://github.com/bitpont/mcp-server) · ★ 0 — Compare token swap and bridge quotes, inspect lending markets and check permissions needed for wallet-approved actions.
 
 ## Communication & Messaging
 
 Slack, email, chat and messaging platforms.
 
 - **[Resend MCP](https://bestmcpservers.ai/servers/resend)** · `Official` · [GitHub](https://github.com/resend/resend-mcp) · ★ 592 — Send and receive email and manage contacts through Resend.
-- **[LinkedCamp MCP](https://github.com/LinkedCamp/linkedcamp-mcp)** · `Official` · [GitHub](https://github.com/LinkedCamp/linkedcamp-mcp) · ★ 1 — Remote MCP server for LinkedIn and email outreach: campaigns, sequences, leads, unified inbox and analytics.
 
 ## Maps, Travel & Weather
 
@@ -201,41 +192,61 @@ Scanning, secrets and threat intelligence.
 
 There are two ways to suggest a server:
 
-1. **Open a submission issue:** [Submit an MCP server](https://github.com/Partridge12/best-mcp-servers/issues/new?template=submit-server.yml). Fill in the form; an automated check looks up the GitHub repo and posts the results.
+1. **Open a submission issue:** [Submit an MCP server](https://github.com/Partridge12/best-mcp-servers/issues/new?template=submit-server.yml). Fill in the form, including website, tools, and install or remote endpoint.
 2. **Open a pull request:** add the server to [`data/servers.json`](data/servers.json) and run `python3 scripts/generate_readme.py` to rebuild this README. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 To fix or report an existing listing, [open an update issue](https://github.com/Partridge12/best-mcp-servers/issues/new?template=update-listing.yml).
 
-Every submission is reviewed by a maintainer. Meeting the criteria does not guarantee a listing.
+Every submission is reviewed by a maintainer. Meeting the criteria does not guarantee a listing. Dead links, broken endpoints, and non-MCP submissions are rejected.
 
-## Badge for your README
+## Listing tiers
 
-Once your server is listed, you can optionally add this badge to your own README so users can find its install configs on bestmcpservers.ai:
+| Tier | Review | Placement | Website link |
+| --- | --- | --- | --- |
+| **Standard** (free) | 5–7 days | GitHub list and `bestmcpservers.ai/servers/<slug>` | `rel="nofollow"` |
+| **Verified** (free with badge) | Same day | Verified highlight on bestmcpservers.ai | dofollow |
+| **Featured** (paid) | Same day | Pinned at the top of the category and homepage | See [Featured listings](https://bestmcpservers.ai/submit#featured) |
+
+Standard listings need 50 or more GitHub stars, or an established official vendor. Early-stage working MCP servers under 50 stars, and brand-new hosted SaaS MCPs, can qualify for review by placing the **Listed on BestMCPServers.ai** badge on the website footer or MCP docs page and providing `badge_url`.
+
+## Badge for your site or README
+
+Add this badge to your website footer, MCP docs page, or GitHub README to request Verified review and a dofollow website link:
 
 [![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+
+Markdown for a GitHub README:
 
 ```markdown
 [![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
 ```
 
-To link straight to your listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`. The badge is optional and never a condition of listing.
+HTML for a website footer or docs page:
+
+```html
+<a href="https://bestmcpservers.ai"><img src="https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb" alt="Listed on BestMCPServers.ai" /></a>
+```
+
+To link straight to your listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`. Include the page URL as `badge_url` in your submission.
 
 ## Inclusion criteria
 
 A server must meet all of the following:
 
-1. It has a public GitHub repo, or is an official vendor-hosted remote documented on the vendor's own domain.
-2. It is not archived and has a commit or release in the last 6 months.
-3. It is installable via npm, PyPI or OCI (Docker), or has a working remote URL.
-4. Its README documents its tools and setup.
-5. It is not a fork, duplicate, test, demo or template.
-6. It is an official vendor server, or a community server with 100 or more GitHub stars.
+1. It is a real, working MCP server with a live remote endpoint or an installable package (`npx`, `uvx`, or Docker).
+2. It has live documentation or a vendor website.
+3. It documents at least 3 real MCP tools.
+4. It has a public GitHub repo, or is an official vendor-hosted remote documented on the vendor's own domain.
+5. It is not archived and has a commit or release in the last 6 months.
+6. It is not a fork, duplicate, test, demo, template, or non-MCP listing.
+7. It has 50 or more GitHub stars, is an established official vendor server, or qualifies through the early-stage badge path.
 
 ## Data and contributing
 
 - [`data/servers.json`](data/servers.json) is the machine-readable source of truth for this list.
+- [`data/servers.schema.json`](data/servers.schema.json) describes required and optional listing fields.
 - [`scripts/generate_readme.py`](scripts/generate_readme.py) builds this README from that file.
-- Contribution rules and the review process are in [CONTRIBUTING.md](CONTRIBUTING.md).
+- Contribution rules, the quality bar, and the 3-tier review process are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

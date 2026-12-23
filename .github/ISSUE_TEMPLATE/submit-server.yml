@@ -1,13 +1,16 @@
 name: Submit an MCP server
-description: Suggest an MCP server for the Best MCP Servers list and bestmcpservers.ai.
+description: Suggest a working MCP server for the Best MCP Servers list and bestmcpservers.ai.
 title: "[Submission]: "
 labels: ["submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for suggesting a server. Please read the [inclusion criteria](https://github.com/Partridge12/best-mcp-servers/blob/main/CONTRIBUTING.md#inclusion-criteria) first.
-        An automated check will look up the GitHub repo and comment with the results. Every submission is reviewed by a maintainer, and listing is not guaranteed.
+        Thanks for suggesting a server. Read the [quality bar and listing tiers](https://github.com/Partridge12/best-mcp-servers/blob/main/CONTRIBUTING.md) first.
+
+        Every server must be a real, working MCP server with a live remote endpoint or installable package, live documentation or a website, and **3 or more real MCP tools**. Dead links, broken endpoints, and non-MCP submissions are rejected.
+
+        **Standard** review takes 5–7 days. Add the Listed on BestMCPServers.ai badge and a `badge_url` for **Verified** same-day review. Early-stage servers under 50 GitHub stars can qualify through that badge path. Featured placement is at [bestmcpservers.ai/submit#featured](https://bestmcpservers.ai/submit#featured).
   - type: input
     id: name
     attributes:
@@ -24,11 +27,30 @@ body:
     validations:
       required: false
   - type: input
+    id: website
+    attributes:
+      label: Website or documentation URL
+      description: Live vendor homepage or MCP docs. Dead links are rejected.
+      placeholder: https://example.com/docs/mcp
+    validations:
+      required: true
+  - type: input
     id: package
     attributes:
-      label: Package (npm, PyPI or OCI) or remote URL
-      description: How users install or connect to the server.
-      placeholder: e.g. npm @playwright/mcp, or https://mcp.example.com/mcp
+      label: Remote MCP endpoint or install command
+      description: A working remote URL, or an npx, uvx, or Docker install command.
+      placeholder: e.g. npx -y @playwright/mcp, or https://mcp.example.com/mcp
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: MCP tool names
+      description: List at least 3 real MCP tool names, one per line.
+      placeholder: |
+        browser_navigate
+        browser_click
+        browser_snapshot
     validations:
       required: true
   - type: dropdown
@@ -45,6 +67,11 @@ body:
         - Monitoring & Observability
         - AI & Agents
         - Files & Documents
+        - Finance & Payments
+        - Communication & Messaging
+        - Design, Image & Media
+        - Maps, Travel & Weather
+        - Security
         - Other
     validations:
       required: true
@@ -66,6 +93,24 @@ body:
         - Not sure
     validations:
       required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Requested listing tier
+      options:
+        - Standard (free, 5–7 day review, 50+ stars or established official vendor)
+        - Verified (free with badge, same-day review, dofollow link)
+        - Featured (paid, same-day review, pinned placement)
+    validations:
+      required: true
+  - type: input
+    id: badge_url
+    attributes:
+      label: Badge URL
+      description: Required for Verified and for early-stage servers under 50 stars. Page that hosts the Listed on BestMCPServers.ai badge.
+      placeholder: https://example.com or https://github.com/owner/repo
+    validations:
+      required: false
   - type: input
     id: relationship
     attributes:
@@ -73,23 +118,41 @@ body:
       placeholder: e.g. Maintainer, contributor, user
     validations:
       required: false
+  - type: markdown
+    attributes:
+      value: |
+        Badge snippets if you are requesting Verified or the early-stage path:
+
+        Markdown:
+
+        ```markdown
+        [![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+        ```
+
+        HTML:
+
+        ```html
+        <a href="https://bestmcpservers.ai"><img src="https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb" alt="Listed on BestMCPServers.ai" /></a>
+        ```
   - type: checkboxes
     id: criteria
     attributes:
-      label: Inclusion criteria
-      description: Confirm each criterion that applies.
+      label: Quality bar
+      description: Confirm each requirement that applies.
       options:
+        - label: It is a real, working MCP server with a live remote endpoint or an installable package.
+          required: true
+        - label: It has live documentation or a vendor website.
+          required: true
+        - label: It lists 3 or more real MCP tools.
+          required: true
         - label: It has a public GitHub repo, or is an official vendor-hosted remote documented on the vendor's own domain.
           required: true
         - label: It is not archived and has a commit or release in the last 6 months.
           required: true
-        - label: It is installable via npm, PyPI or OCI (Docker), or has a working remote URL.
+        - label: It is not a fork, duplicate, test, demo, template, or non-MCP listing.
           required: true
-        - label: Its README documents its tools and setup.
-          required: true
-        - label: It is not a fork, duplicate, test, demo or template.
-          required: true
-        - label: It is an official vendor server, or a community server with 100 or more GitHub stars.
+        - label: It has 50 or more GitHub stars, is an established official vendor, or includes a badge_url for the early-stage path.
           required: true
         - label: I understand that submissions are reviewed and that listing is not guaranteed.
           required: true
