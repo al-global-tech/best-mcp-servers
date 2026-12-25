@@ -8070,6 +8070,28 @@
         "check_limits"
       ],
       "badge_url": "https://github.com/Influtics/influtics-plugin"
+    },
+    {
+      "slug": "martllm",
+      "name": "MartLLM MCP",
+      "profile": "https://bestmcpservers.ai/servers/martllm",
+      "repo": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+      "docs": "https://martllm.com/docs/mcp",
+      "website": "https://martllm.com",
+      "stars": 0,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "design-media",
+      "description": "Search 1,400+ chat, image, video, speech and music models, price a call before running it, then generate.",
+      "tier": "standard",
+      "endpoint": "https://api.martllm.com/mcp",
+      "install": "npx -y martllm init",
+      "tools": [
+        "get_model",
+        "list_models",
+        "quote"
+      ],
+      "badge_url": null
     }
   ]
 }
