@@ -5,7 +5,7 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **403 servers** (146 official vendor servers and 257 community servers) (2 verified). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **403 servers** (146 official vendor servers and 257 community servers) (3 verified). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
@@ -36,6 +36,7 @@ Know a server that belongs here? **[Submit it with a pull request](#how-to-submi
 
 Design tools, image, audio and video.
 
+- **[MartLLM MCP](https://bestmcpservers.ai/servers/martllm)** · `Verified` · `Official` · [GitHub](https://github.com/AL-Global-Org/martllm-claude-plugin) · ★ 0 — Search 1,400+ chat, image, video, speech and music models, price a call before running it, then generate.
 - **[tldraw MCP](https://bestmcpservers.ai/servers/tldraw)** · `Official` · [GitHub](https://github.com/tldraw/tldraw) · ★ 51,841 (parent repo) — An interactive tldraw canvas for agents, via the MCP app spec.
 - **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** · [GitHub](https://github.com/ahujasid/mcp-for-blender) · ★ 40,925 — Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
 - **[Sculta MCP](https://github.com/wrong-nebula/sculta)** · [GitHub](https://github.com/wrong-nebula/sculta) · ★ 36,653 — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server.
@@ -80,7 +81,6 @@ Design tools, image, audio and video.
 - **[Gpt Image 2 6 MCP Server](https://bestmcpservers.ai/servers/gpt-image-2-6-mcp-server)** · [GitHub](https://github.com/fujc683/gpt-image-2-6-mcp-server) · ★ 101 — Use GPT Image 2.6 from Claude, Cursor and VS Code via MCP.
 - **[Cloudinary MCP](https://github.com/cloudinary/mcp)** · `Official` · [GitHub](https://github.com/cloudinary/mcp) · ★ 1 — Cloudinary MCP Server.
 - **[MakeAIVideo MCP](https://github.com/makeaivideo-ai/mcp)** · `Official` · [GitHub](https://github.com/makeaivideo-ai/mcp) · ★ 0 — Official MakeAIVideo MCP server for generating AI videos with scripts, voiceovers, talking avatars, captions, and social publishing.
-- **[MartLLM MCP](https://bestmcpservers.ai/servers/martllm)** · `Official` · [GitHub](https://github.com/AL-Global-Org/martllm-claude-plugin) · ★ 0 — Search 1,400+ chat, image, video, speech and music models, price a call before running it, then generate.
 
 ## Developer Tools
 

@@ -8083,7 +8083,7 @@
       "official": true,
       "category": "design-media",
       "description": "Search 1,400+ chat, image, video, speech and music models, price a call before running it, then generate.",
-      "tier": "standard",
+      "tier": "verified",
       "endpoint": "https://api.martllm.com/mcp",
       "install": "npx -y martllm init",
       "tools": [
@@ -8091,7 +8091,7 @@
         "list_models",
         "quote"
       ],
-      "badge_url": null
+      "badge_url": "https://martllm.com/docs/mcp"
     }
   ]
 }
