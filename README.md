@@ -523,11 +523,11 @@ Every submission is reviewed by a maintainer. Meeting the criteria does not guar
 | **Verified** (free with badge) | Same day | Verified badge and highlight on bestmcpservers.ai, priority placement |
 | **Featured** (paid) | Same day | Pinned at the top of the category and homepage. See [Featured listings](https://bestmcpservers.ai/submit#featured) |
 
-Standard listings need 50 or more GitHub stars, or an established official vendor. Early-stage working MCP servers under 50 stars, and brand-new hosted SaaS MCPs, can qualify for review by placing the **Listed on BestMCPServers.ai** badge on the website footer or MCP docs page and providing `badge_url`.
+Standard listings need 50 or more GitHub stars, or an established official vendor, and use the standard free review path. **Fast-track review and Verified status** require placing the monochrome **Listed on BestMCPServers.ai** badge on the project's official website or documentation page, such as the homepage footer or MCP docs page, and providing `badge_url` for that page. A GitHub README alone does not qualify for fast-track review or Verified status. Early-stage working MCP servers under 50 stars, and brand-new hosted SaaS MCPs, can qualify for review through the same website or docs badge.
 
 ## Badge for your site or README
 
-Add this badge to your website footer, MCP docs page, or GitHub README to request Verified review, a Verified highlight, and priority placement:
+To request fast-track review and Verified status, place this monochrome badge on your project's official website or documentation page, such as the homepage footer or MCP docs page. A GitHub README alone does not qualify for fast-track review or Verified status. The HTML snippet below is the one to use on a website or docs page:
 
 [![BestMCPServers](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)
 

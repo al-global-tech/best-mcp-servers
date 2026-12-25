@@ -43,13 +43,13 @@ Established official vendor servers can qualify without the 50-star threshold.
 | **Verified** | Free with badge | Same day | Same-day review, Verified badge and highlight on bestmcpservers.ai, and priority placement. Also the path for working early-stage servers under 50 stars. |
 | **Featured** | Paid | Same day | Same-day review and pinned Featured placement at the top of the category and homepage on bestmcpservers.ai. Badge not required. Details: [bestmcpservers.ai/submit#featured](https://bestmcpservers.ai/submit#featured). |
 
-To request Verified, add the badge to your website footer, MCP docs, or GitHub README and include `badge_url` in the submission.
+To request Verified status and fast-track review, place the monochrome badge on the project's official website or documentation page, such as the homepage footer or MCP docs page, and include `badge_url` pointing at that page. A GitHub README alone does not qualify for fast-track review or Verified status. Established repos with 50 or more GitHub stars, and established official vendor servers, can still use the standard free submission path without a badge.
 
 ## Badge snippets
 
 Use these after the server is accepted, or before review if you are requesting Verified or the early-stage path.
 
-Markdown for a GitHub README:
+Markdown (a GitHub README alone does not qualify for fast-track review or Verified status):
 
 ```markdown
 [![BestMCPServers](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)

@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use this form to correct a listing, report a dead link or broken MCP endpoint, or request an upgrade from Standard to Verified after you add the Listed on BestMCPServers.ai badge.
+        Use this form to correct a listing, report a dead link or broken MCP endpoint, or request an upgrade from Standard to Verified after you add the Listed on BestMCPServers.ai badge to your official website or documentation page. Fast-track review and Verified status require the badge on the official website or docs page. A GitHub README alone does not qualify.
   - type: input
     id: server
     attributes:
@@ -38,8 +38,8 @@ body:
     id: badge_url
     attributes:
       label: Badge URL (for Verified requests)
-      description: Page that hosts the Listed on BestMCPServers.ai badge.
-      placeholder: https://example.com or https://github.com/owner/repo
+      description: Official website or documentation page that hosts the Listed on BestMCPServers.ai badge. A GitHub README alone does not qualify for Verified status.
+      placeholder: https://example.com or https://example.com/docs/mcp
     validations:
       required: false
   - type: textarea

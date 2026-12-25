@@ -12,7 +12,7 @@
 - Category:
 - Official vendor server? (yes/no):
 - Requested tier: Standard / Verified / Featured
-- Badge URL (required for Verified or under 50 stars):
+- Badge URL (official website or docs page, required for fast-track review and Verified status, or for under 50 stars):
 - GitHub stars:
 
 ## Checklist
@@ -28,7 +28,7 @@
 - [ ] It is not archived and has a commit or release in the last 6 months.
 - [ ] It is not a fork, duplicate, test, demo, template, or non-MCP listing.
 - [ ] It has 50 or more GitHub stars, is an established official vendor, or includes `badge_url` for the early-stage / Verified path.
-- [ ] If requesting Verified, the Listed on BestMCPServers.ai badge is live on `badge_url`.
+- [ ] Fast-track review & Verified status: I added the Listed on BestMCPServers.ai badge to our official website or docs page (required for fast-track review; GitHub README alone does not qualify).
 
 Verified badge snippets:
 

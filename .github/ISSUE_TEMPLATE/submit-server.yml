@@ -10,7 +10,7 @@ body:
 
         Every server must be a real, working MCP server with a live remote endpoint or installable package, live documentation or a website, and **3 or more real MCP tools**. Dead links, broken endpoints, and non-MCP submissions are rejected.
 
-        **Standard** review takes 5–7 days. Add the Listed on BestMCPServers.ai badge and a `badge_url` for **Verified** same-day review. Early-stage servers under 50 GitHub stars can qualify through that badge path. Featured placement is at [bestmcpservers.ai/submit#featured](https://bestmcpservers.ai/submit#featured).
+        **Standard** review takes 5–7 days and is the free path for servers with 50 or more GitHub stars or established official vendors. **Fast-track review and Verified status** require the Listed on BestMCPServers.ai badge on the project's official website or documentation page (such as the homepage footer or MCP docs page), plus a `badge_url` for that page. A GitHub README alone does not qualify for fast-track review or Verified status. Early-stage servers under 50 GitHub stars can qualify through that website or docs badge path. Featured placement is at [bestmcpservers.ai/submit#featured](https://bestmcpservers.ai/submit#featured).
   - type: input
     id: name
     attributes:
@@ -107,8 +107,8 @@ body:
     id: badge_url
     attributes:
       label: Badge URL
-      description: Required for Verified and for early-stage servers under 50 stars. Page that hosts the Listed on BestMCPServers.ai badge.
-      placeholder: https://example.com or https://github.com/owner/repo
+      description: Required for fast-track review, Verified status, and early-stage servers under 50 stars. Official website or documentation page that hosts the Listed on BestMCPServers.ai badge. A GitHub README alone does not qualify.
+      placeholder: https://example.com or https://example.com/docs/mcp
     validations:
       required: false
   - type: input
@@ -121,7 +121,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Badge snippets if you are requesting Verified or the early-stage path:
+        Badge snippets if you are requesting fast-track review, Verified status, or the early-stage path. Place the badge on your official website or docs page. A GitHub README alone does not qualify.
 
         Markdown:
 
