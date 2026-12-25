@@ -8034,6 +8034,42 @@
       "endpoint": "https://library.maestrogtm.com/mcp",
       "tier": "verified",
       "badge_url": "https://timkeeeeeen.github.io/maestro-ad-library-skill/mcp.html"
+    },
+    {
+      "slug": "influtics",
+      "name": "Influtics MCP",
+      "profile": null,
+      "repo": "https://github.com/Influtics/influtics-plugin",
+      "docs": "https://www.influtics.com/integrations/mcp",
+      "website": "https://www.influtics.com",
+      "stars": 0,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "search",
+      "description": "Official Influtics MCP server to track influencer videos and creator profiles across 11 social platforms, query real-time and historical analytics with daily increments, and manage campaigns and shared reports.",
+      "tier": "verified",
+      "endpoint": "https://mcp.influtics.com/mcp",
+      "tools": [
+        "track_video",
+        "untrack_video",
+        "update_videos_by_url",
+        "list_tracked_videos",
+        "get_video_stats",
+        "get_blogger_details",
+        "get_analytics_overview",
+        "get_analytics_by_day",
+        "get_analytics_for_date",
+        "get_dashboard_metrics",
+        "list_campaigns",
+        "get_campaign_details",
+        "list_shared_reports",
+        "get_shared_report_data",
+        "get_shared_report_stats",
+        "create_shared_report",
+        "get_account_info",
+        "check_limits"
+      ],
+      "badge_url": "https://github.com/Influtics/influtics-plugin"
     }
   ]
 }

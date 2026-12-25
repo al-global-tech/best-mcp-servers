@@ -5,7 +5,7 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **401 servers** (144 official vendor servers and 257 community servers) (1 verified). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **402 servers** (145 official vendor servers and 257 community servers) (2 verified). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
@@ -15,10 +15,10 @@ Know a server that belongs here? **[Submit it with a pull request](#how-to-submi
 - [Developer Tools](#developer-tools) (41)
 - [AI & Agents](#ai--agents) (39)
 - [Cloud & DevOps](#cloud--devops) (34)
+- [Search & Research](#search--research) (32)
 - [Browser Automation](#browser-automation) (31)
 - [Databases](#databases) (31)
 - [Productivity & Project Management](#productivity--project-management) (31)
-- [Search & Research](#search--research) (31)
 - [Finance & Payments](#finance--payments) (30)
 - [Security](#security) (25)
 - [Communication & Messaging](#communication--messaging) (24)
@@ -210,6 +210,43 @@ Kubernetes, Terraform, cloud providers and deployment. [See this category on bes
 - **[Netlify MCP](https://github.com/netlify/netlify-mcp)** · `Official` · [GitHub](https://github.com/netlify/netlify-mcp) · ★ 77 — Official Netlify MCP server to create, deploy, manage, and inspect Netlify projects and environment variables.
 - **[Prefect MCP](https://github.com/PrefectHQ/prefect-mcp-server)** · `Official` · [GitHub](https://github.com/PrefectHQ/prefect-mcp-server) · ★ 59 — Official Prefect MCP server for inspecting Prefect Cloud and self-hosted flow runs, deployments, and work pools.
 
+## Search & Research
+
+Web search, news and research APIs for agents. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/search).
+
+- **[Influtics MCP](https://github.com/Influtics/influtics-plugin)** · `Verified` · `Official` · [GitHub](https://github.com/Influtics/influtics-plugin) · ★ 0 — Official Influtics MCP server to track influencer videos and creator profiles across 11 social platforms, query real-time and historical analytics with daily increments, and manage campaigns and shared reports.
+- **[Maestro B2B Ad Library](https://bestmcpservers.ai/servers/maestro-b2b-ad-library)** · `Verified` · `Official` · [Vendor docs](https://maestrogtm.com/b2b-ad-library/connect/) — Official Maestro MCP server to search B2B ads across LinkedIn, Meta, Google and TikTok by phrase or advertiser, compare brands, and check where each ad sends the reader.
+- **[Exa MCP](https://bestmcpservers.ai/servers/exa)** · `Official` · [GitHub](https://github.com/exa-labs/exa-mcp-server) · ★ 5,331 — Web search, content fetching and multi-step research from Exa.
+- **[Paper Search MCP](https://github.com/openags/paper-search-mcp)** · [GitHub](https://github.com/openags/paper-search-mcp) · ★ 3,356 — MCP, CLI, Skills for searching and downloading academic papers from multiple sources like arXiv, PubMed, bioRxiv, etc.
+- **[arXiv MCP](https://bestmcpservers.ai/servers/arxiv)** · [GitHub](https://github.com/blazickjp/arxiv-mcp-server) · ★ 3,340 — Search, download and read arXiv papers from your agent.
+- **[Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp)** · [GitHub](https://github.com/chrisryugj/korean-law-mcp) · ★ 3,026 — 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 23개 도메인, 조례 정비 레이더, 신구조문대비표 | MCP server for Korean law: statutes, precedents and ordinances from.
+- **[Bright Data MCP](https://bestmcpservers.ai/servers/brightdata)** · `Official` · [GitHub](https://github.com/brightdata/brightdata-mcp) · ★ 2,805 — Real-time web search, scraping and browser automation.
+- **[Perplexity MCP](https://bestmcpservers.ai/servers/perplexity)** · `Official` · [GitHub](https://github.com/perplexityai/modelcontextprotocol) · ★ 2,693 — Real-time web search, reasoning and research via the Perplexity API Platform.
+- **[Ripwire MCP](https://github.com/redhat-et/ripwire)** · `Official` · [GitHub](https://github.com/redhat-et/ripwire) · ★ 2,636 — The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases.
+- **[Tavily MCP](https://bestmcpservers.ai/servers/tavily)** · `Official` · [GitHub](https://github.com/tavily-ai/tavily-mcp) · ★ 2,518 — Real-time web search, extraction, mapping and crawling.
+- **[Brave Search MCP](https://bestmcpservers.ai/servers/brave-search)** · `Official` · [GitHub](https://github.com/brave/brave-search-mcp-server) · ★ 1,633 — Web, local, image, video and news search from the Brave Search API.
+- **[Duckduckgo MCP](https://github.com/nickclyde/duckduckgo-mcp-server)** · [GitHub](https://github.com/nickclyde/duckduckgo-mcp-server) · ★ 1,617 — A Model Context Protocol (MCP) server that provides web search capabilities through DuckDuckGo, with additional features for content fetching and parsing.
+- **[SearXNG MCP](https://bestmcpservers.ai/servers/searxng)** · [GitHub](https://github.com/ihor-sokoliuk/mcp-searxng) · ★ 1,418 — Privacy-respecting web search through a SearXNG instance.
+- **[Google Ads MCP](https://github.com/googleads/google-ads-mcp)** · [GitHub](https://github.com/googleads/google-ads-mcp) · ★ 1,343 — Model Context Protocol (MCP) server for Google Ads MCP.
+- **[Mcp Use MCP](https://github.com/Cappybara12/mcp-use)** · [GitHub](https://github.com/Cappybara12/mcp-use) · ★ 1,012 — An AI-powered content workflow that turns RSS feeds and industry discussions into research-backed, SEO-ready content and Reddit ideas.
+- **[Code Index MCP](https://github.com/johnhuang316/code-index-mcp)** · [GitHub](https://github.com/johnhuang316/code-index-mcp) · ★ 1,005 — A Model Context Protocol (MCP) server that helps large language models index, search, and analyze code repositories with minimal setup.
+- **[Reddit Mcp Buddy MCP](https://github.com/karanb192/reddit-mcp-buddy)** · [GitHub](https://github.com/karanb192/reddit-mcp-buddy) · ★ 934 — Clean, LLM-optimized Reddit MCP server. Browse posts, search content, analyze users. No fluff, just Reddit data.
+- **[Claw Orchestrator MCP](https://github.com/Enderfga/claw-orchestrator)** · [GitHub](https://github.com/Enderfga/claw-orchestrator) · ★ 675 — Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write pass. Cross-engine fan-out, councils.
+- **[Spanish Top Tech Companies](https://bestmcpservers.ai/servers/spanish-top-tech-companies)** · [GitHub](https://github.com/pugarte7/spanish-top-tech-companies) · ★ 675 — MCP server to find and apply to tech jobs in Spain with your AI agent: job search, remote jobs, companies, salaries, auto apply. MCP para buscar trabajo y empleo tech en España: ofertas en remoto, empresas...
+- **[Hevy MCP](https://bestmcpservers.ai/servers/hevy-mcp)** · [GitHub](https://github.com/chrisdoc/hevy-mcp) · ★ 566 — Manage your Hevy workouts, routines, folders, and exercise templates. Create and update sessions faster, organize plans, and search exercises to build workouts quickly. Stay synced with changes so your training log...
+- **[YouTube Transcript MCP](https://bestmcpservers.ai/servers/youtube-transcript)** · [GitHub](https://github.com/jkawamoto/mcp-youtube-transcript) · ★ 508 — Fetch YouTube transcripts and metadata for LLM workflows.
+- **[MCP Taiwan Legal DB](https://bestmcpservers.ai/servers/mcp-taiwan-legal-db)** · [GitHub](https://github.com/lawchat-oss/mcp-taiwan-legal-db) · ★ 240 — 台灣司法院判決 + 全國法規資料庫 MCP server · Query Taiwan legal data from any MCP AI agent.
+- **[Perplexity Web MCP](https://bestmcpservers.ai/servers/perplexity-web-mcp)** · [GitHub](https://github.com/jacob-bd/perplexity-web-mcp) · ★ 227 — MCP server and Anthropic API-compatible interface for Perplexity AI web interface.
+- **[Handle MCP](https://bestmcpservers.ai/servers/handle-mcp)** · [GitHub](https://github.com/NJohansen/handle-mcp) · ★ 212 — MCP server for nemlig.com, BilkaToGo, Rema1000: search products, add to cart and price comparisons. You always accept and pay yourself.
+- **[SerpApi MCP](https://bestmcpservers.ai/servers/serpapi)** · `Official` · [GitHub](https://github.com/serpapi/serpapi-mcp) · ★ 196 — Search engine results and data extraction via SerpApi.
+- **[Paper Search MCP Nodejs](https://bestmcpservers.ai/servers/paper-search-mcp-nodejs)** · [GitHub](https://github.com/Dianel555/paper-search-mcp-nodejs) · ★ 192 — A Node.js implementation of the Model Context Protocol (MCP) server for searching and downloading academic papers from multiple sources, including **Web of Science**, arXiv, and more.
+- **[MCP Rubber Duck](https://bestmcpservers.ai/servers/mcp-rubber-duck)** · [GitHub](https://github.com/nesquikm/mcp-rubber-duck) · ★ 185 — An MCP server that acts as a bridge to query multiple OpenAI-compatible LLMs with MCP tool access. Just like rubber duck debugging, explain your problems to various AI "ducks" who can actually research and get...
+- **[MCP Scholarly](https://bestmcpservers.ai/servers/mcp-scholarly)** · [GitHub](https://github.com/adityak74/mcp-scholarly) · ★ 185 — A MCP server to search for accurate academic articles.
+- **[Pubmed MCP Server](https://bestmcpservers.ai/servers/pubmed-mcp-server)** · [GitHub](https://github.com/cyanheads/pubmed-mcp-server) · ★ 179 — Search PubMed/Europe PMC, fetch articles and full text (PMC/EPMC/Unpaywall), citations, MeSH terms via MCP. STDIO or Streamable HTTP.
+- **[Search1api MCP](https://bestmcpservers.ai/servers/search1api-mcp)** · `Official` · [GitHub](https://github.com/superagents-lab/search1api-mcp) · ★ 177 — Official Search1API MCP server for web search, news, crawling, sitemaps, and trends—hosted with OAuth 2.1 or local via npm.
+- **[Oxylabs MCP](https://bestmcpservers.ai/servers/oxylabs)** · `Official` · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · ★ 106 — Clean, structured data from any website through Oxylabs.
+- **[Clinicaltrialsgov MCP Server](https://bestmcpservers.ai/servers/clinicaltrialsgov-mcp-server)** · [GitHub](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) · ★ 104 — Search ClinicalTrials.gov trials, retrieve study details and results, and match patients to eligible trials via MCP. STDIO or Streamable HTTP.
+
 ## Browser Automation
 
 Drive real browsers and scrape the web from your AI client. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/browser).
@@ -317,42 +354,6 @@ Notes, tasks, calendars and project tools. [See this category on bestmcpservers.
 - **[Contentful MCP](https://github.com/contentful/contentful-mcp-server)** · `Official` · [GitHub](https://github.com/contentful/contentful-mcp-server) · ★ 64 — MCP (Model Context Protocol) server for the Contentful Management API.
 - **[Sharepoint Embedded MCP](https://github.com/microsoft/SharePoint-Embedded-MCP-Server)** · `Official` · [GitHub](https://github.com/microsoft/SharePoint-Embedded-MCP-Server) · ★ 16 — SharePoint Embedded MCP Server.
 - **[Linear MCP](https://bestmcpservers.ai/servers/linear)** · `Official` · [Vendor docs](https://linear.app/docs/mcp) — Linear's hosted MCP server for finding, creating and updating issues.
-
-## Search & Research
-
-Web search, news and research APIs for agents. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/search).
-
-- **[Maestro B2B Ad Library](https://bestmcpservers.ai/servers/maestro-b2b-ad-library)** · `Verified` · `Official` · [Vendor docs](https://maestrogtm.com/b2b-ad-library/connect/) — Official Maestro MCP server to search B2B ads across LinkedIn, Meta, Google and TikTok by phrase or advertiser, compare brands, and check where each ad sends the reader.
-- **[Exa MCP](https://bestmcpservers.ai/servers/exa)** · `Official` · [GitHub](https://github.com/exa-labs/exa-mcp-server) · ★ 5,331 — Web search, content fetching and multi-step research from Exa.
-- **[Paper Search MCP](https://github.com/openags/paper-search-mcp)** · [GitHub](https://github.com/openags/paper-search-mcp) · ★ 3,356 — MCP, CLI, Skills for searching and downloading academic papers from multiple sources like arXiv, PubMed, bioRxiv, etc.
-- **[arXiv MCP](https://bestmcpservers.ai/servers/arxiv)** · [GitHub](https://github.com/blazickjp/arxiv-mcp-server) · ★ 3,340 — Search, download and read arXiv papers from your agent.
-- **[Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp)** · [GitHub](https://github.com/chrisryugj/korean-law-mcp) · ★ 3,026 — 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 23개 도메인, 조례 정비 레이더, 신구조문대비표 | MCP server for Korean law: statutes, precedents and ordinances from.
-- **[Bright Data MCP](https://bestmcpservers.ai/servers/brightdata)** · `Official` · [GitHub](https://github.com/brightdata/brightdata-mcp) · ★ 2,805 — Real-time web search, scraping and browser automation.
-- **[Perplexity MCP](https://bestmcpservers.ai/servers/perplexity)** · `Official` · [GitHub](https://github.com/perplexityai/modelcontextprotocol) · ★ 2,693 — Real-time web search, reasoning and research via the Perplexity API Platform.
-- **[Ripwire MCP](https://github.com/redhat-et/ripwire)** · `Official` · [GitHub](https://github.com/redhat-et/ripwire) · ★ 2,636 — The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases.
-- **[Tavily MCP](https://bestmcpservers.ai/servers/tavily)** · `Official` · [GitHub](https://github.com/tavily-ai/tavily-mcp) · ★ 2,518 — Real-time web search, extraction, mapping and crawling.
-- **[Brave Search MCP](https://bestmcpservers.ai/servers/brave-search)** · `Official` · [GitHub](https://github.com/brave/brave-search-mcp-server) · ★ 1,633 — Web, local, image, video and news search from the Brave Search API.
-- **[Duckduckgo MCP](https://github.com/nickclyde/duckduckgo-mcp-server)** · [GitHub](https://github.com/nickclyde/duckduckgo-mcp-server) · ★ 1,617 — A Model Context Protocol (MCP) server that provides web search capabilities through DuckDuckGo, with additional features for content fetching and parsing.
-- **[SearXNG MCP](https://bestmcpservers.ai/servers/searxng)** · [GitHub](https://github.com/ihor-sokoliuk/mcp-searxng) · ★ 1,418 — Privacy-respecting web search through a SearXNG instance.
-- **[Google Ads MCP](https://github.com/googleads/google-ads-mcp)** · [GitHub](https://github.com/googleads/google-ads-mcp) · ★ 1,343 — Model Context Protocol (MCP) server for Google Ads MCP.
-- **[Mcp Use MCP](https://github.com/Cappybara12/mcp-use)** · [GitHub](https://github.com/Cappybara12/mcp-use) · ★ 1,012 — An AI-powered content workflow that turns RSS feeds and industry discussions into research-backed, SEO-ready content and Reddit ideas.
-- **[Code Index MCP](https://github.com/johnhuang316/code-index-mcp)** · [GitHub](https://github.com/johnhuang316/code-index-mcp) · ★ 1,005 — A Model Context Protocol (MCP) server that helps large language models index, search, and analyze code repositories with minimal setup.
-- **[Reddit Mcp Buddy MCP](https://github.com/karanb192/reddit-mcp-buddy)** · [GitHub](https://github.com/karanb192/reddit-mcp-buddy) · ★ 934 — Clean, LLM-optimized Reddit MCP server. Browse posts, search content, analyze users. No fluff, just Reddit data.
-- **[Claw Orchestrator MCP](https://github.com/Enderfga/claw-orchestrator)** · [GitHub](https://github.com/Enderfga/claw-orchestrator) · ★ 675 — Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write pass. Cross-engine fan-out, councils.
-- **[Spanish Top Tech Companies](https://bestmcpservers.ai/servers/spanish-top-tech-companies)** · [GitHub](https://github.com/pugarte7/spanish-top-tech-companies) · ★ 675 — MCP server to find and apply to tech jobs in Spain with your AI agent: job search, remote jobs, companies, salaries, auto apply. MCP para buscar trabajo y empleo tech en España: ofertas en remoto, empresas...
-- **[Hevy MCP](https://bestmcpservers.ai/servers/hevy-mcp)** · [GitHub](https://github.com/chrisdoc/hevy-mcp) · ★ 566 — Manage your Hevy workouts, routines, folders, and exercise templates. Create and update sessions faster, organize plans, and search exercises to build workouts quickly. Stay synced with changes so your training log...
-- **[YouTube Transcript MCP](https://bestmcpservers.ai/servers/youtube-transcript)** · [GitHub](https://github.com/jkawamoto/mcp-youtube-transcript) · ★ 508 — Fetch YouTube transcripts and metadata for LLM workflows.
-- **[MCP Taiwan Legal DB](https://bestmcpservers.ai/servers/mcp-taiwan-legal-db)** · [GitHub](https://github.com/lawchat-oss/mcp-taiwan-legal-db) · ★ 240 — 台灣司法院判決 + 全國法規資料庫 MCP server · Query Taiwan legal data from any MCP AI agent.
-- **[Perplexity Web MCP](https://bestmcpservers.ai/servers/perplexity-web-mcp)** · [GitHub](https://github.com/jacob-bd/perplexity-web-mcp) · ★ 227 — MCP server and Anthropic API-compatible interface for Perplexity AI web interface.
-- **[Handle MCP](https://bestmcpservers.ai/servers/handle-mcp)** · [GitHub](https://github.com/NJohansen/handle-mcp) · ★ 212 — MCP server for nemlig.com, BilkaToGo, Rema1000: search products, add to cart and price comparisons. You always accept and pay yourself.
-- **[SerpApi MCP](https://bestmcpservers.ai/servers/serpapi)** · `Official` · [GitHub](https://github.com/serpapi/serpapi-mcp) · ★ 196 — Search engine results and data extraction via SerpApi.
-- **[Paper Search MCP Nodejs](https://bestmcpservers.ai/servers/paper-search-mcp-nodejs)** · [GitHub](https://github.com/Dianel555/paper-search-mcp-nodejs) · ★ 192 — A Node.js implementation of the Model Context Protocol (MCP) server for searching and downloading academic papers from multiple sources, including **Web of Science**, arXiv, and more.
-- **[MCP Rubber Duck](https://bestmcpservers.ai/servers/mcp-rubber-duck)** · [GitHub](https://github.com/nesquikm/mcp-rubber-duck) · ★ 185 — An MCP server that acts as a bridge to query multiple OpenAI-compatible LLMs with MCP tool access. Just like rubber duck debugging, explain your problems to various AI "ducks" who can actually research and get...
-- **[MCP Scholarly](https://bestmcpservers.ai/servers/mcp-scholarly)** · [GitHub](https://github.com/adityak74/mcp-scholarly) · ★ 185 — A MCP server to search for accurate academic articles.
-- **[Pubmed MCP Server](https://bestmcpservers.ai/servers/pubmed-mcp-server)** · [GitHub](https://github.com/cyanheads/pubmed-mcp-server) · ★ 179 — Search PubMed/Europe PMC, fetch articles and full text (PMC/EPMC/Unpaywall), citations, MeSH terms via MCP. STDIO or Streamable HTTP.
-- **[Search1api MCP](https://bestmcpservers.ai/servers/search1api-mcp)** · `Official` · [GitHub](https://github.com/superagents-lab/search1api-mcp) · ★ 177 — Official Search1API MCP server for web search, news, crawling, sitemaps, and trends—hosted with OAuth 2.1 or local via npm.
-- **[Oxylabs MCP](https://bestmcpservers.ai/servers/oxylabs)** · `Official` · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · ★ 106 — Clean, structured data from any website through Oxylabs.
-- **[Clinicaltrialsgov MCP Server](https://bestmcpservers.ai/servers/clinicaltrialsgov-mcp-server)** · [GitHub](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) · ★ 104 — Search ClinicalTrials.gov trials, retrieve study details and results, and match patients to eligible trials via MCP. STDIO or Streamable HTTP.
 
 ## Finance & Payments
 
